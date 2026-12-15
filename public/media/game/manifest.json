@@ -1,0 +1,342 @@
+{
+  "style": "Guache e nanquim de livro ilustrado, diorama 2D em camadas, luz de manhã tropical",
+  "generated": "2026-12-13",
+  "model": "gemini-nano-banana-3 2K",
+  "parallax": {
+    "far": 0.2,
+    "mid": 0.5,
+    "sprites": 1
+  },
+  "assets": [
+    {
+      "file": "/media/game/capivara-luneta.webp",
+      "role": "sprite",
+      "zone": "1-pesquisa",
+      "width": 611,
+      "height": 800,
+      "bytes": 53438,
+      "alpha": true,
+      "placement": "Capivara da pesquisa olhando pela luneta. Alterna com a do rádio.",
+      "prompt": "design/game/prompts/P.txt"
+    },
+    {
+      "file": "/media/game/capivara-radio.webp",
+      "role": "sprite",
+      "zone": "1-pesquisa",
+      "width": 611,
+      "height": 800,
+      "bytes": 58128,
+      "alpha": true,
+      "placement": "Capivara com rádio e mapa.",
+      "prompt": "design/game/prompts/P.txt"
+    },
+    {
+      "file": "/media/game/cesto.webp",
+      "role": "prop",
+      "zone": "5-resultado",
+      "width": 709,
+      "height": 604,
+      "bytes": 48448,
+      "alpha": true,
+      "placement": "Cesto que recebe as aprovadas. Desenhar as orbes entre a parede de trás e a borda da frente com clip-path ou duas cópias.",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/hero-phone.webp",
+      "role": "fundo-unico",
+      "zone": "abertura-celular",
+      "width": 900,
+      "height": 1600,
+      "bytes": 145554,
+      "alpha": false,
+      "placement": "Primeira tela no celular (375 de largura): object-fit cover, ancorado embaixo; o terço de cima é céu para o título.",
+      "prompt": "design/game/prompts/H9.txt"
+    },
+    {
+      "file": "/media/game/og-arte.webp",
+      "role": "og-arte",
+      "zone": "compartilhamento",
+      "width": 1600,
+      "height": 900,
+      "bytes": 119642,
+      "alpha": false,
+      "placement": "A mesma arte sem texto, 16:9, para recompor o cartão.",
+      "prompt": "design/game/prompts/OG.txt"
+    },
+    {
+      "file": "/media/game/og.jpg",
+      "role": "og",
+      "zone": "compartilhamento",
+      "width": 1200,
+      "height": 675,
+      "bytes": 191718,
+      "alpha": false,
+      "placement": "Cartão 1200x630 recomendado; este tem 1200x675 (16:9). Título em Familjen Grotesk sobre a arte.",
+      "prompt": "design/game/prompts/OG.txt"
+    },
+    {
+      "file": "/media/game/orbe-aprovada-1.webp",
+      "role": "sprite-orbe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 174,
+      "height": 250,
+      "bytes": 6680,
+      "alpha": true,
+      "placement": "Ideia aprovada, variação 1. Brilho extra por CSS (drop-shadow #F2B634), nunca halo pintado. Cai pela malha guiada pelo scroll até o cesto.",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/orbe-aprovada-2.webp",
+      "role": "sprite-orbe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 174,
+      "height": 250,
+      "bytes": 5858,
+      "alpha": true,
+      "placement": "Ideia aprovada, variação 2. Brilho extra por CSS (drop-shadow #F2B634), nunca halo pintado. Cai pela malha guiada pelo scroll até o cesto.",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/orbe-aprovada-3.webp",
+      "role": "sprite-orbe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 174,
+      "height": 250,
+      "bytes": 4656,
+      "alpha": true,
+      "placement": "Ideia aprovada, variação 3. Brilho extra por CSS (drop-shadow #F2B634), nunca halo pintado. Cai pela malha guiada pelo scroll até o cesto.",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/orbe-descartada-1.webp",
+      "role": "sprite-orbe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 174,
+      "height": 250,
+      "bytes": 3394,
+      "alpha": true,
+      "placement": "Ideia descartada, variação 1. Fosca, fica sobre a malha com a etiqueta do motivo (cartão HTML).",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/orbe-descartada-2.webp",
+      "role": "sprite-orbe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 174,
+      "height": 250,
+      "bytes": 3444,
+      "alpha": true,
+      "placement": "Ideia descartada, variação 2. Fosca, fica sobre a malha com a etiqueta do motivo (cartão HTML).",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/orbe-descartada-3.webp",
+      "role": "sprite-orbe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 174,
+      "height": 250,
+      "bytes": 3346,
+      "alpha": true,
+      "placement": "Ideia descartada, variação 3. Fosca, fica sobre a malha com a etiqueta do motivo (cartão HTML).",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/panorama.webp",
+      "role": "chave-de-estilo",
+      "zone": "todas",
+      "width": 1600,
+      "height": 900,
+      "bytes": 183102,
+      "alpha": false,
+      "placement": "Panorama do mundo inteiro. Mapa de navegação no fim da página ou fundo do menu de zonas.",
+      "prompt": "design/game/prompts/K0.txt"
+    },
+    {
+      "file": "/media/game/peneira.webp",
+      "role": "prop",
+      "zone": "4-taturana",
+      "width": 750,
+      "height": 800,
+      "bytes": 124668,
+      "alpha": true,
+      "placement": "A peneira de pé, malha transparente: orbes passam por trás do aro. Camada da frente; o cesto vai embaixo dela na zona 5 ou na transição 4 para 5.",
+      "prompt": "design/game/prompts/S.txt"
+    },
+    {
+      "file": "/media/game/tatu-abaco.webp",
+      "role": "sprite",
+      "zone": "2-modelagem",
+      "width": 753,
+      "height": 800,
+      "bytes": 62542,
+      "alpha": true,
+      "placement": "Tatu da modelagem no ábaco (finanças).",
+      "prompt": "design/game/prompts/M.txt"
+    },
+    {
+      "file": "/media/game/tatu-balanca.webp",
+      "role": "sprite",
+      "zone": "2-modelagem",
+      "width": 753,
+      "height": 800,
+      "bytes": 62916,
+      "alpha": true,
+      "placement": "Tatu com balança e engrenagem (processos e lucro). Espelhado para olhar à direita.",
+      "prompt": "design/game/prompts/M.txt"
+    },
+    {
+      "file": "/media/game/taturana-carimba.webp",
+      "role": "sprite",
+      "zone": "4-taturana",
+      "width": 800,
+      "height": 645,
+      "bytes": 47498,
+      "alpha": true,
+      "placement": "Pose do carimbo, no quadro em que a marca ✓ ? ⚠ aparece no cartão.",
+      "prompt": "design/game/prompts/T.txt"
+    },
+    {
+      "file": "/media/game/taturana-idle.webp",
+      "role": "sprite",
+      "zone": "4-taturana",
+      "width": 800,
+      "height": 645,
+      "bytes": 40374,
+      "alpha": true,
+      "placement": "Pose parada. Mesma tela das outras duas, ancorada embaixo à esquerda: trocar src não faz pular.",
+      "prompt": "design/game/prompts/T.txt"
+    },
+    {
+      "file": "/media/game/taturana-inspeciona.webp",
+      "role": "sprite",
+      "zone": "4-taturana",
+      "width": 800,
+      "height": 645,
+      "bytes": 46856,
+      "alpha": true,
+      "placement": "Pose com lupa, quando uma ideia está sob análise.",
+      "prompt": "design/game/prompts/T.txt"
+    },
+    {
+      "file": "/media/game/tucano-megafone.webp",
+      "role": "sprite",
+      "zone": "3-marketing",
+      "width": 800,
+      "height": 742,
+      "bytes": 54188,
+      "alpha": true,
+      "placement": "Tucano do marketing no megafone (redes).",
+      "prompt": "design/game/prompts/K.txt"
+    },
+    {
+      "file": "/media/game/tucano-tv.webp",
+      "role": "sprite",
+      "zone": "3-marketing",
+      "width": 800,
+      "height": 742,
+      "bytes": 49228,
+      "alpha": true,
+      "placement": "Tucano com TV (mídia).",
+      "prompt": "design/game/prompts/K.txt"
+    },
+    {
+      "file": "/media/game/z1-far.webp",
+      "role": "fundo-longe",
+      "zone": "1-pesquisa",
+      "width": 1600,
+      "height": 900,
+      "bytes": 58114,
+      "alpha": false,
+      "placement": "Camada de trás da zona 1 (mar e costa). Parallax 0.2. No celular, cobre a altura e corre na horizontal com o scroll.",
+      "prompt": "design/game/prompts/F1.txt"
+    },
+    {
+      "file": "/media/game/z1-mid.webp",
+      "role": "fundo-meio",
+      "zone": "1-pesquisa",
+      "width": 1600,
+      "height": 900,
+      "bytes": 158584,
+      "alpha": false,
+      "placement": "Acampamento: mapa, luneta, mastro com pipas de sinais. Parallax 0.5, alpha. Palco vazio no centro para a capivara.",
+      "prompt": "design/game/prompts/M1.txt"
+    },
+    {
+      "file": "/media/game/z2-far.webp",
+      "role": "fundo-longe",
+      "zone": "2-modelagem",
+      "width": 1600,
+      "height": 900,
+      "bytes": 70788,
+      "alpha": false,
+      "placement": "Vale de roças e vila. Parallax 0.2.",
+      "prompt": "design/game/prompts/F2.txt"
+    },
+    {
+      "file": "/media/game/z2-mid.webp",
+      "role": "fundo-meio",
+      "zone": "2-modelagem",
+      "width": 1600,
+      "height": 900,
+      "bytes": 135976,
+      "alpha": false,
+      "placement": "Oficina aberta com engrenagens, ábaco, balança, bancada de teste e carrinho de moedas. Parallax 0.5, alpha.",
+      "prompt": "design/game/prompts/M2.txt"
+    },
+    {
+      "file": "/media/game/z3-far.webp",
+      "role": "fundo-longe",
+      "zone": "3-marketing",
+      "width": 1600,
+      "height": 900,
+      "bytes": 67080,
+      "alpha": false,
+      "placement": "Cidade do interior com torre de igreja. Parallax 0.2.",
+      "prompt": "design/game/prompts/F3.txt"
+    },
+    {
+      "file": "/media/game/z3-mid.webp",
+      "role": "fundo-meio",
+      "zone": "3-marketing",
+      "width": 1600,
+      "height": 900,
+      "bytes": 150182,
+      "alpha": false,
+      "placement": "Torre com telas e antena, outdoor em branco, quiosque de chita. O outdoor e as telas em branco recebem dado real por cima (HTML). Parallax 0.5, alpha.",
+      "prompt": "design/game/prompts/M3.txt"
+    },
+    {
+      "file": "/media/game/z4-far.webp",
+      "role": "fundo-longe",
+      "zone": "4-taturana e 5-resultado",
+      "width": 1600,
+      "height": 900,
+      "bytes": 57222,
+      "alpha": false,
+      "placement": "Morro das ipês, o mais luminoso. Serve às zonas 4 e 5 seguidas.",
+      "prompt": "design/game/prompts/F4.txt"
+    },
+    {
+      "file": "/media/game/z4-mid.webp",
+      "role": "fundo-meio",
+      "zone": "4-taturana",
+      "width": 1600,
+      "height": 900,
+      "bytes": 139058,
+      "alpha": false,
+      "placement": "Ipê com mesa de inspeção à esquerda, monte vazio à direita para a peneira. Parallax 0.5, alpha.",
+      "prompt": "design/game/prompts/M4.txt"
+    },
+    {
+      "file": "/media/game/z5-mid.webp",
+      "role": "fundo-meio",
+      "zone": "5-resultado",
+      "width": 1600,
+      "height": 900,
+      "bytes": 126032,
+      "alpha": false,
+      "placement": "Muro com lampiões à esquerda, cerca de etiquetas à direita, centro vazio para o cesto. Parallax 0.5, alpha.",
+      "prompt": "design/game/prompts/M5.txt"
+    }
+  ]
+}

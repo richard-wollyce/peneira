@@ -1,0 +1,95 @@
+{
+  "agente": "Américas",
+  "pautas": [
+    {
+      "titulo": "Fed sobe juros pela segunda vez em 2026 e sinaliza mais altas",
+      "resumo": "Em 9/12 o Fed subiu a taxa em 0,25 ponto, para a faixa de 4% a 4,25%, com inflação perto de 3,8%. As projeções indicam mais meio ponto até o fim de 2027 e cortes só a partir de 2028.",
+      "sinal": "regra nova",
+      "dor": "Tenho dívida no cartão e financiamento variável, a parcela sobe todo mês e não sei como renegociar antes de virar bola de neve.",
+      "quem_paga": "Famílias endividadas nos EUA, pequenas empresas com crédito rotativo, fintechs de refinanciamento e consolidação de dívida.",
+      "fontes": [
+        {"titulo": "Why is the US Fed raising interest rates and will it curb inflation? (Al Jazeera)", "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation", "data": "2026-12-10"},
+        {"titulo": "Federal Reserve lifts key interest rate, signals more hikes to come (WFSB)", "url": "https://www.wfsb.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/?outputType=amp", "data": "2026-12-09"}
+      ]
+    },
+    {
+      "titulo": "EUA perdem 6 mil vagas em novembro e força de trabalho encolhe",
+      "resumo": "O relatório de emprego de novembro veio com corte de 6 mil vagas, contra expectativa de alta de 90 mil, e a força de trabalho perdeu 178 mil pessoas. O desemprego caiu para 4% porque menos gente procura emprego, efeito de aposentadorias e da repressão à imigração, e o tempo médio desempregado subiu para 27,4 semanas.",
+      "sinal": "crise",
+      "dor": "Estou há mais de seis meses procurando emprego e as vagas sumiram, enquanto meu negócio não acha mão de obra porque os imigrantes foram embora.",
+      "quem_paga": "Profissionais em recolocação, empresas de agro, construção e serviços sem mão de obra, plataformas de recrutamento e requalificação.",
+      "fontes": [
+        {"titulo": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market (ITV)", "url": "https://www.itv.com/news/2026-12-03/us-reports-a-surprise-job-loss-for-november-and-weak-wage-growth", "data": "2026-12-03"},
+        {"titulo": "US hiring unexpectedly stalls as employers cut 6,000 jobs in November (ABC15)", "url": "https://www.abc15.com/politics/economy/us-hiring-unexpectedly-stalls-as-employers-cut-6-000-jobs-in-november", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "Anthropic entra no Nasdaq-100 semanas depois do maior IPO da história",
+      "resumo": "A Anthropic abriu capital em 19/11 a US$ 83 por ação e levantou US$ 81,3 bilhões, acima dos US$ 75 bilhões da SpaceX. Em 3/12 a Nasdaq anunciou a entrada da empresa no Nasdaq-100 em 21/12 pela regra de entrada rápida, enquanto o calendário de IPOs de dezembro nos EUA ficou vazio.",
+      "sinal": "subindo",
+      "dor": "Todo mundo fala em ganhar com IA, mas eu não sei se compro na euforia, e minha empresa não sabe como usar IA sem virar só custo.",
+      "quem_paga": "Investidores pessoa física atrás de análise independente, empresas médias que precisam implantar IA com retorno medido.",
+      "fontes": [
+        {"titulo": "Anthropic secures Nasdaq-100 spot weeks after record IPO (political.org)", "url": "https://political.org/2026/12/03/anthropic-secures-nasdaq-100-spot-weeks-after-record-ipo-and-a-volatile-first-stretch-of-trading/", "data": "2026-12-03"},
+        {"titulo": "IPO News: Anthropic to join Nasdaq-100 on December 21 (IPOX)", "url": "https://www.ipox.com/news/ipo-news-anthropic-to-join-nasdaq-100-on-december-21", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "The Children's Place pede recuperação judicial e busca comprador",
+      "resumo": "A rede de roupa infantil, dona da Gymboree, pediu Chapter 11 em Nova Jersey no início de novembro, com 514 lojas nos EUA e prazo de propostas até 9/12. Vale-presentes deixaram de valer em 12/12 e o programa de pontos acabou na mesma data.",
+      "sinal": "morreu",
+      "dor": "Tinha vale-presente e pontos acumulados e perdi tudo. Pais perdem a loja de shopping barata para roupa infantil que troca de tamanho a cada estação.",
+      "quem_paga": "Pais com filhos pequenos (revenda e aluguel de roupa infantil), donos de shopping que precisam preencher lojas vazias.",
+      "fontes": [
+        {"titulo": "The Children's Place files for chapter 11 bankruptcy to pursue asset sale (FashionUnited)", "url": "https://fashionunited.com/news/business/the-childrens-place-files-for-chapter-11-bankruptcy-to-pursue-asset-sale/2026110975618", "data": "2026-11-09"},
+        {"titulo": "Children's Place bankruptcy and Massachusetts stores (Boston Globe)", "url": "https://www.bostonglobe.com/2026/11/10/business/childrens-place-bankruptcy-massachusetts-stores/", "data": "2026-11-10"}
+      ]
+    },
+    {
+      "titulo": "Na Black Friday, 78% de quem parcelou com BNPL testou um provedor novo",
+      "resumo": "Pesquisa PYMNTS de 30/11 mostra que 10,9% dos compradores da Black Friday usaram compre agora, pague depois, e 78% deles usaram um provedor que nunca tinham usado. Entre quem vive de salário em salário o uso chega a 18%, e a Adobe estima US$ 21,3 bilhões em BNPL online na temporada.",
+      "sinal": "subindo",
+      "dor": "Tenho parcelas em quatro aplicativos diferentes, não sei quanto devo no total nem qual vence quando.",
+      "quem_paga": "Consumidores endividados (painel único de parcelas), bancos e birôs de crédito que não enxergam essa dívida.",
+      "fontes": [
+        {"titulo": "Nearly 8 in 10 Black Friday BNPL Shoppers Tried a New Provider (PYMNTS)", "url": "https://pymnts.com/bnpl/2026/nearly-80percent-black-friday-bnpl-shoppers-tried-new-provider", "data": "2026-11-30"},
+        {"titulo": "BNPL holiday season 2026 (Stablecoin Insider, resumo de dados Adobe)", "url": "https://stablecoininsider.org/bnpl-holiday-season-2026/", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "Canadá corre por acordo antes da tarifa de 50% sobre carros em 1º de janeiro",
+      "resumo": "Trump anunciou em agosto que a tarifa sobre carros, peças e aço do Canadá vai a 50% em 1/1/2027, e o Canadá tenta um acordo provisório até a cúpula do G20 de 14 e 15/12. Na mesa está cortar a tarifa de veículos de 25% para 15%, e Carney diz que pode abrir o setor a montadoras chinesas se a conversa falhar.",
+      "sinal": "regra nova",
+      "dor": "Sou fornecedor de autopeças em Ontário e não sei se em três semanas meu produto fica 50% mais caro para o meu maior cliente.",
+      "quem_paga": "Fornecedores de autopeças e aço do Canadá, importadores americanos, consultorias de origem e regras de conteúdo.",
+      "fontes": [
+        {"titulo": "Canada, U.S. aim for tariff deal by G20 summit as questions mount over auto sector's viability (The Hub)", "url": "https://thehub.ca/2026/12/07/canada-u-s-aim-for-tariff-deal-by-g20-summit-as-questions-mount-over-auto-sectors-viability/", "data": "2026-12-07"},
+        {"titulo": "Canada seeks interim U.S. trade deal ahead of threatened auto tariff hike (The Hub)", "url": "https://thehub.ca/2026/12/03/canada-seeks-interim-u-s-trade-deal-ahead-of-threatened-auto-tariff-hike/", "data": "2026-12-03"},
+        {"titulo": "Trump slams Canada with new 50 percent auto tariffs from January (Al Jazeera)", "url": "https://aljazeera.com/economy/2026/8/24/trump-slams-canada-with-new-50-percent-auto-tariffs-for-2027", "data": "2026-08-24"}
+      ]
+    },
+    {
+      "titulo": "Argentina chega aos três anos de Milei à beira da recessão técnica",
+      "resumo": "A atividade caiu 1,8% no terceiro trimestre depois de recuar 0,6% no segundo, e o PIB oficial sai em 16/12. A inflação de 12 meses voltou a 33,1%, moradia e serviços básicos subiram 693% desde dezembro de 2023 e o desemprego chegou a 7,9%.",
+      "sinal": "crise",
+      "dor": "Meu salário sobe menos que a conta de luz e gás, e meu pequeno negócio perde cliente porque ninguém está gastando.",
+      "quem_paga": "Famílias argentinas que precisam cortar gasto fixo, pequenos negócios que precisam vender fora do país em dólar.",
+      "fontes": [
+        {"titulo": "Argentina economía recesión técnica Milei (Emol)", "url": "https://www.emol.com/noticias/Economia/2026/11/29/1218439/argentina-economia-recesion-tecnica-milei.html", "data": "2026-11-29"},
+        {"titulo": "Three years on, Milei's economic model under scrutiny (Buenos Aires Times)", "url": "https://batimes.com.ar/news/economy/three-years-on-mileis-economic-model-under-scrutiny.phtml", "data": "2026-12-10"}
+      ]
+    },
+    {
+      "titulo": "Tarifas do México sobre produtos chineses arrecadam 24% menos que o previsto",
+      "resumo": "Desde janeiro o México cobra de 5% a 50% sobre 1.463 itens de países sem acordo comercial, sobretudo China, e as importações desses itens vindas da Ásia caíram 23,2%. Em novembro a Fazenda viu arrecadação 24% abaixo do esperado, e Sheinbaum se reuniu com Xi Jinping na APEC para tratar do comércio.",
+      "sinal": "regra nova",
+      "dor": "Eu revendia produto chinês barato ou comprava na Shein e na Temu, e agora o preço subiu e não sei de quem comprar.",
+      "quem_paga": "Varejistas e revendedores mexicanos que precisam de fornecedor local ou de país com acordo, importadores que precisam de classificação fiscal.",
+      "fontes": [
+        {"titulo": "México: aranceles a China, recaudación menor a lo previsto (Expansión)", "url": "https://expansion.mx/economia/2026/11/18/mexico-aranceles-china-recaudacion-menor-previsto-hacienda", "data": "2026-11-18"},
+        {"titulo": "Sheinbaum y Xi Jinping en APEC: comercio México China (Expansión)", "url": "https://expansion.mx/economia/2026/11/16/sheinbaum-xi-jinping-apec-comercio-mexico-china", "data": "2026-11-16"},
+        {"titulo": "Funcionan los aranceles de México: importaciones desde Asia caen 23.2% (El Financiero)", "url": "https://www.elfinanciero.com.mx/economia/2026/07/21/funcionan-los-aranceles-de-mexico-importaciones-desde-asia-caen-232-por-ciento/", "data": "2026-07-21"}
+      ]
+    }
+  ]
+}

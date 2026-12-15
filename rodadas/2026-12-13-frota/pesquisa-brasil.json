@@ -1,0 +1,92 @@
+{
+  "agente": "Brasil",
+  "pautas": [
+    {
+      "titulo": "Copom mantem a Selic em 13,75% e fecha 2026 sem novo corte",
+      "resumo": "Na reuniao de 9/12 o Copom manteve a Selic em 13,75% pela segunda vez seguida, por unanimidade, depois de cinco cortes. Em janeiro o mercado esperava fechar o ano em 12,25%, e o Focus projeta inflacao de 5,2% em 2026 e 5,3% em 2027.",
+      "sinal": "crise",
+      "dor": "Sou dono de pequena empresa e planejei 2027 contando com juro menor. Meu capital de giro e meu financiamento seguem caros e o cliente parcela menos.",
+      "quem_paga": "PMEs que dependem de credito de giro, varejistas que vendem parcelado, consultorias financeiras e fintechs de credito para PME",
+      "fontes": [
+        {"titulo": "Copom mantem Selic em 13,75% e juros caem menos que o esperado em 2026", "url": "https://opovo.com.br/noticias/economia/2026/12/09/copom-mantem-selic-em-1375-pela-segunda-vez-consecutiva.html", "data": "2026-12-09"},
+        {"titulo": "Copom mantem Selic em 13,75% ao ano na ultima reuniao de 2026", "url": "https://forbes.com.br/forbes-money/2026/12/copom-mantem-selic-em-1375-ao-ano-na-ultima-reuniao-de-2026/", "data": "2026-12-09"}
+      ]
+    },
+    {
+      "titulo": "Recuperacao extrajudicial soma R$ 312,49 bilhoes em 67 pedidos em 2026",
+      "resumo": "O Observatorio Brasileiro de Recuperacao Extrajudicial contou 67 pedidos ate novembro, com R$ 312,49 bilhoes em dividas, mais de 16 vezes o total de 2025. Alem de Raizen e Braskem, entraram varejistas como Ri Happy (R$ 827,4 milhoes) e Chilli Beans (R$ 328,7 milhoes), e a Casas Bahia pediu recuperacao judicial de R$ 17,3 bilhoes em agosto.",
+      "sinal": "crise",
+      "dor": "Sou fornecedor ou lojista parceiro de uma rede em reestruturacao. Nao sei se vou receber, quanto vou perder e como medir o risco do proximo cliente grande.",
+      "quem_paga": "Fornecedores de medio porte de grandes varejistas, credores comerciais, departamentos de credito e cobranca, escritorios de reestruturacao",
+      "fontes": [
+        {"titulo": "Acordos de recuperacao extrajudicial somam R$ 312,5 bilhoes em 67 pedidos", "url": "https://brapi.dev/news/acordos-de-recuperacao-extrajudicial-somam-r-312-5-bilhoes-em-67-pedidos-94175a18", "data": "2026-11-12"},
+        {"titulo": "Justica de SP defere processamento da recuperacao judicial da Casas Bahia com dividas de R$ 17,3 bilhoes", "url": "https://centraldovarejo.com.br/justica-de-sp-defere-processamento-da-recuperacao-judicial-da-casas-bahia-com-dividas-de-r-173-bilhoes/", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "Inadimplencia bate recorde com 84,6 milhoes de brasileiros",
+      "resumo": "A Serasa contou 84,6 milhoes de consumidores inadimplentes em outubro, alta de 0,4% sobre setembro, com divida media de R$ 7.225,61. As financeiras ganharam peso (21,3% das dividas, alta de 0,64 p.p.) e contas de agua, luz e gas sao 20,2%.",
+      "sinal": "crise",
+      "dor": "Tenho conta atrasada em varios lugares, nao sei por onde comecar a pagar e meu nome sujo me trava para alugar, trabalhar e comprar.",
+      "quem_paga": "Credores e financeiras que precisam recuperar carteira, plataformas de renegociacao, empregadores que oferecem educacao financeira como beneficio",
+      "fontes": [
+        {"titulo": "Inadimplencia cresce em outubro, mas ritmo de alta desacelera, aponta Serasa", "url": "https://www.serasa.com.br/imprensa/inadimplencia-cresce-outubro-ritmo-alta-desacelera-serasa/", "data": "2026-11 (dia nao confirmado)"}
+      ]
+    },
+    {
+      "titulo": "Black Friday 2026 tem mais pedidos e tiquete medio menor",
+      "resumo": "Na sexta 27/11 o e-commerce vendeu R$ 5,45 bilhoes, alta de 3%, com 10,49 milhoes de pedidos (+10,5%) e tiquete medio de R$ 519,79 (-5,5%). Beleza e Perfumaria cresceu 21,2%, Eletronicos caiu 18,4% e Informatica 13,9%; o Itau BBA aponta que o 11.11 dos marketplaces tira forca da data.",
+      "sinal": "caindo",
+      "dor": "Sou lojista e vendo mais pedidos com margem menor. O frete e a operacao por pedido sobem enquanto cada carrinho traz menos dinheiro.",
+      "quem_paga": "Lojistas de e-commerce e sellers de marketplace, marcas de beleza que crescem no canal online, operadores logisticos de pedidos pequenos",
+      "fontes": [
+        {"titulo": "Black Friday 2026: e-commerce vende R$ 5,45 bi na sexta, mas tiquete medio cai 5,5%", "url": "https://centraldovarejo.com.br/black-friday-2026-e-commerce-vende-r-545-bi-na-sexta-mas-tiquete-medio-cai-55/", "data": "2026-11-27"},
+        {"titulo": "Black Friday perde forca para o 11/11, diz Itau BBA", "url": "https://bpmoney.com.br/economia/black-friday-perde-forca-11-11-varejo-itau-bba/", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "CBS comeca a ser cobrada em 1 de janeiro e empresas chegam sem preparo",
+      "resumo": "A CBS substitui PIS e Cofins a partir de 1/1/2027; o TCU calculou aliquota de referencia de 11,3% e o Senado tem ate 15/12 para fixar o numero. O Decreto 13.194/2026, de 2/12, revisou o regulamento, e profissionais relatam instabilidade na ferramenta da CBS liberada em 20/11.",
+      "sinal": "regra nova",
+      "dor": "Sou empresario ou contador e em poucas semanas preciso emitir nota com tributo novo, sem saber a aliquota final, com cadastro de produtos desatualizado e sistema instavel para apurar credito.",
+      "quem_paga": "Empresas do lucro presumido e real, prestadores de servico com folha alta, escritorios de contabilidade, softwares de gestao e emissao fiscal",
+      "fontes": [
+        {"titulo": "CBS de 11,3% pressiona empresas as vesperas de 2027", "url": "https://capitalaberto.com.br/regulacao/2026/11/cbs-de-11-3-pressiona-empresas-as-vesperas-de-2027", "data": "2026-11-03"},
+        {"titulo": "CBS: indefinicao da aliquota preocupa empresas para 2027", "url": "https://bpmoney.com.br/economia/cbs-indefinicao-da-aliquota-preocupa-empresas-para-2027/", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "Lei 15.577 amplia renegociacao de dividas rurais e deixa revendas de fora",
+      "resumo": "A Lei 15.577/2026, publicada em 8/12, inclui contratos em atraso desde 2021, operacoes adimplentes e CPRs, com prazo de ate 10 anos nos casos graves; dividas com revendas, tradings e agroindustrias ficam de fora. A Opea contou 1.263 produtores em recuperacao judicial no primeiro semestre, alta de 66% em um ano, e preve o pico entre o fim de 2026 e o inicio de 2027.",
+      "sinal": "regra nova",
+      "dor": "Sou produtor e nao sei se meu contrato se enquadra nem como montar o pedido antes do prazo. Sou revenda de insumos e meu credito ficou fora do socorro.",
+      "quem_paga": "Produtores medios endividados, cooperativas, revendas de insumos com carteira a receber, assessorias de credito rural",
+      "fontes": [
+        {"titulo": "Governo amplia renegociacao de divida rural; entenda", "url": "https://www.acessa.com/economia/2026/12/345695-governo-amplia-renegociacao-de-divida-rural-entenda.html", "data": "2026-12-08"},
+        {"titulo": "Opea preve pico de recuperacoes judiciais ate inicio de 2027", "url": "https://agfeed.com.br/financas/opea-preve-pico-de-recuperacoes-judiciais-ate-inicio-de-2027", "data": "2026-10-08"}
+      ]
+    },
+    {
+      "titulo": "Google: brasileiro buscou Copa, eleicao e quanto custa viajar e colecionar",
+      "resumo": "O Google publicou em 9/12 as Buscas do Ano: Copa do Mundo lidera, seguida de temas da eleicao, com Flavio Bolsonaro e Lula entre as pessoas mais buscadas. Em 'quanto custa' aparecem album e ingresso da Copa e GTA 6; em 'viagem para', Cabo Verde, Noruega e Curacao.",
+      "sinal": "subindo",
+      "dor": "Quero viajar para destinos novos e gastar com lazer e colecao, mas nao sei quanto custa de verdade nem como planejar com o dinheiro apertado.",
+      "quem_paga": "Agencias e plataformas de viagem, marcas de entretenimento e colecionaveis, criadores de conteudo de custo e planejamento",
+      "fontes": [
+        {"titulo": "As Buscas do Ano: o que o brasileiro perguntou ao Google em 2026", "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/", "data": "2026-12-09"},
+        {"titulo": "Google revela as 10 buscas que mais cresceram no Brasil em 2026", "url": "https://istoe.com.br/google-buscas-mais-pesquisadas-brasil-2026-ranking", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "Startups de agentes de IA para atendimento e vendas seguem captando",
+      "resumo": "A Khal, que usa agentes de IA para atendimento, vendas e retencao, captou R$ 10 milhoes em seed liderada pela Big Bets em 1/12. Em 2026 tambem captaram Inner AI (R$ 30 milhoes) e Freedom.AI (R$ 14,5 milhoes), ambas com produtos de IA para empresas.",
+      "sinal": "nasceu",
+      "dor": "Tenho equipe pequena de atendimento e vendas, perco cliente por demora na resposta e nao tenho caixa para contratar mais gente com juro alto.",
+      "quem_paga": "PMEs de servico e varejo com alto volume de mensagens, operacoes de cobranca e retencao",
+      "fontes": [
+        {"titulo": "Khal capta R$ 10 milhoes para agentes", "url": "https://www.baguete.com.br/noticias/khal-capta-r-10-milhoes-para-agentes", "data": "2026-12-01"},
+        {"titulo": "Inner AI capta R$ 30 milhoes", "url": "https://www.baguete.com.br/public/noticias/inner-ai-capta-r-30-milhoes", "data": "data nao confirmada"}
+      ]
+    }
+  ]
+}

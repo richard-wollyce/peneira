@@ -1,0 +1,101 @@
+{
+  "agente": "Europa e África",
+  "pautas": [
+    {
+      "titulo": "Luz no atacado passa de 500 euros por MWh em onze países europeus",
+      "resumo": "Em 3 de dezembro o preço do dia seguinte passou de 500 euros por MWh em onze países, nível que não se via desde a crise de 2022; Eslováquia, Hungria e Alemanha ficaram em média em 580, 560 e 558 euros. Frio, pouco vento e gás caro pelo bloqueio no Estreito de Ormuz explicam a alta, e a média de novembro passou de 210 euros por MWh na maioria dos mercados.",
+      "sinal": "crise",
+      "dor": "Sou dono de uma fábrica ou de uma padaria com contrato de luz atrelado ao preço do dia, e não sei quanto vou pagar no fim do mês nem quando posso ligar as máquinas sem perder dinheiro.",
+      "quem_paga": "Indústria média e comércio com consumo alto de energia, prefeituras e operadores de baterias e de gestão de demanda.",
+      "fontes": [
+        {"titulo": "European electricity prices surge past €500/MWh to four-year highs", "url": "https://brusselssignal.eu/2026/12/european-electricity-prices-surge-past-e500-mwh-to-four-year-highs/", "data": "2026-12-03"},
+        {"titulo": "Europe's extreme power prices to last into next week on low wind", "url": "https://www.energyconnects.com/news/utilities/2026/december/europe-s-extreme-power-prices-to-last-into-next-week-on-low-wind/", "data": "data não confirmada"},
+        {"titulo": "Electricity prices in Europe continued their record rise in November", "url": "https://gmk.center/en/infographic/electricity-prices-in-europe-continued-their-record-rise-in-november/", "data": "2026-12-07"}
+      ]
+    },
+    {
+      "titulo": "Comissão Europeia propõe acabar com a meta obrigatória de 90% de gás estocado",
+      "resumo": "Em 2 de dezembro a Comissão propôs deixar a meta de estoque de gás expirar no fim de 2027 e trocá-la por uma obrigação das empresas de garantir gás para casas, pequenos negócios e hospitais. Os estoques estavam em 72% em outubro, o nível mais baixo no início de um inverno desde 2011.",
+      "sinal": "regra nova",
+      "dor": "Sou comercializador ou distribuidor de gás e agora a responsabilidade de garantir o abastecimento dos clientes protegidos passa a ser minha, sem saber como provar que cumpri nem quanto isso custa.",
+      "quem_paga": "Comercializadores e distribuidores de gás, donos de armazenagem e grandes consumidores que precisam se proteger do preço no inverno.",
+      "fontes": [
+        {"titulo": "EU to scrap mandatory gas storage targets in energy security overhaul", "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul", "data": "2026-12-02"},
+        {"titulo": "EU Commission scraps gas storage target despite record low stocks ahead of winter", "url": "https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter/", "data": "2026-12-02"},
+        {"titulo": "EC pushes for more flexibility after gas storage law lapses", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/120226-ec-pushes-for-more-flexibility-after-gas-storage-law-lapses", "data": "2026-12-02"}
+      ]
+    },
+    {
+      "titulo": "Falências na Alemanha sobem 9% em 2026 e chegam ao maior nível desde 2012",
+      "resumo": "A Creditreform divulgou em 8 de dezembro cerca de 26.200 pedidos de falência de empresas em 2026, alta de 9%, com o setor de serviços como o mais atingido. Cerca de 305 mil empregados foram afetados, contra 285 mil em 2025; a fabricante de máquinas Theilen Maschinenbau pediu insolvência em 1 de dezembro.",
+      "sinal": "crise",
+      "dor": "Sou fornecedor de uma empresa alemã e não sei se o cliente vai pagar a próxima fatura; sou trabalhador demitido numa falência e preciso de outro emprego rápido.",
+      "quem_paga": "Fornecedores que vendem a prazo para empresas europeias, seguradoras de crédito, compradores de ativos de empresas falidas e empresas de recolocação.",
+      "fontes": [
+        {"titulo": "Record corporate insolvencies, weak exports put pressure on Germany's economy", "url": "https://internationalfinance.com/economy/record-corporate-insolvencies-weak-exports-put-pressure-on-germanys-economy/", "data": "2026-12-10"},
+        {"titulo": "Fala bankructw w Niemczech. Zagrożonych jest 305 tys. miejsc pracy", "url": "https://www.money.pl/gospodarka/fala-bankructw-w-niemczech-zagrozonych-jest-305-tys-miejsc-pracy-7359416274987456a.html", "data": "2026-12-08"},
+        {"titulo": "Theilen Maschinenbau files for self-administration", "url": "https://www.mtrlegal.com/magazin/en/theilen-maschinenbau-files-for-self-administration/", "data": "2026-12-01"}
+      ]
+    },
+    {
+      "titulo": "Prazo do AI Act para marcar conteúdo gerado por IA venceu em 2 de dezembro",
+      "resumo": "As regras de transparência do Artigo 50 valem desde 2 de agosto de 2026 e exigem rótulo visível em deepfakes e marca legível por máquina em conteúdo sintético. Os fornecedores de sistemas que já estavam no mercado tinham até 2 de dezembro de 2026 para aplicar a marca legível por máquina; o código de prática da Comissão foi finalizado em 10 de junho.",
+      "sinal": "regra nova",
+      "dor": "Sou uma agência ou um aplicativo que gera imagem, voz ou texto com IA para clientes europeus e não sei se meu conteúdo está marcado do jeito que a lei pede nem como provar isso numa fiscalização.",
+      "quem_paga": "Agências de marketing, produtoras, plataformas de conteúdo e empresas de software que vendem IA generativa na União Europeia.",
+      "fontes": [
+        {"titulo": "The EU's AI transparency deadline is weeks away. Is your enterprise ready?", "url": "https://www.cio.com/article/4199109/the-eus-ai-transparency-deadline-is-weeks-away-is-your-enterprise-ready.html", "data": "data não confirmada"},
+        {"titulo": "EU AI Act: Transparency Obligations Take Effect 2 August 2026", "url": "https://cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026", "data": "2026-08-03"},
+        {"titulo": "EU AI Act businesses AI output deepfake labelling duties", "url": "https://www.pinsentmasons.com/Out-Law/News/EU-AI-Act-businesses-AI-output-deepfake-labelling-duties", "data": "data não confirmada"}
+      ]
+    },
+    {
+      "titulo": "Lei antidesmatamento da UE começa a valer em 30 de dezembro para cacau e café africanos",
+      "resumo": "Operadores grandes e médios precisam cumprir a EUDR a partir de 30 de dezembro de 2026, e micro e pequenos a partir de 30 de junho de 2027; a Comissão disse em maio que não reabriria a regra. A Costa do Marfim fornece mais de um terço do cacau importado pela UE, e os bens cobertos pela lei são metade das exportações de São Tomé e Príncipe.",
+      "sinal": "regra nova",
+      "dor": "Sou cooperativa ou exportador de cacau e café com milhares de pequenos produtores e preciso entregar a geolocalização de cada roça ao comprador europeu, ou perco a venda.",
+      "quem_paga": "Exportadores e cooperativas africanas, tradings e fabricantes de chocolate e café na Europa que precisam provar a origem.",
+      "fontes": [
+        {"titulo": "Delay until December 2026 and other developments in the implementation of the EUDR Regulation", "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation", "data": "data não confirmada"},
+        {"titulo": "EU deforestation regulation December 2026 deadline", "url": "https://trellis.net/article/eu-deforestation-regulation-december-2026-deadline/", "data": "data não confirmada"},
+        {"titulo": "The European Union Deforestation Regulation's Uneven Impact", "url": "https://www.iisd.org/articles/deep-dive/european-union-deforestation-regulation-uneven-impact", "data": "data não confirmada"}
+      ]
+    },
+    {
+      "titulo": "Adubo caro pelo bloqueio de Ormuz começa a virar comida cara na África",
+      "resumo": "Cerca de 80% do fertilizante usado na África subsaariana é importado, e a ureia chegou a subir mais de 90% com Ormuz bloqueado; em outubro, autoridades de comércio disseram que vários países decidiram usar menos adubo, o que derruba a safra do ano que vem. Em 2 de dezembro a reserva de grãos do Malawi decidiu buscar mais 230 mil toneladas de milho antes da colheita de abril e não consegue comprar ao preço que oferece.",
+      "sinal": "crise",
+      "dor": "Sou pequeno produtor e não consigo pagar o adubo, então planto sabendo que vou colher menos; sou família na cidade e vejo o preço do milho subir antes da colheita.",
+      "quem_paga": "Governos com programas de subsídio de adubo, distribuidores de insumos, cooperativas, agências de ajuda alimentar e empresas de crédito agrícola.",
+      "fontes": [
+        {"titulo": "Africa food security under threat due to Iran war, trade officials warn", "url": "https://aljazeera.com/news/2026/10/26/africa-food-security-under-threat-due-to-iran-war-warn-trade-officials", "data": "2026-10-26"},
+        {"titulo": "Hormuz exposes Africa's fertiliser structural risk", "url": "https://futures.issafrica.org/blog/2026/Hormuz-exposes-Africas-fertiliser-structural-risk", "data": "data não confirmada"},
+        {"titulo": "Malawi grain reserve maize shortfall", "url": "https://riotimesonline.com/malawi-grain-reserve-maize-shortfall", "data": "2026-12-08"}
+      ]
+    },
+    {
+      "titulo": "Startups, bancos e seguradoras africanas quebram em série e o dinheiro de risco foge do Quênia",
+      "resumo": "A Nairametrics publicou em 20 de novembro a lista de falências do terceiro trimestre: o Banco Central da Nigéria cassou a licença de 46 bancos de microcrédito a partir de 1 de julho, e a Justiça do Quênia nomeou liquidantes para a Copia, que tinha captado cerca de 123 milhões de dólares. O investimento em tecnologia no Quênia caiu 543 milhões de dólares nos nove meses até setembro e chegou ao menor nível em seis anos.",
+      "sinal": "morreu",
+      "dor": "Sou fundador em estágio inicial na Nigéria ou no Quênia e não acho quem invista; sou cliente de um microbanco fechado e não sei como reaver meu dinheiro.",
+      "quem_paga": "Fundadores que precisam de receita sem depender de rodada, investidores que querem diligência melhor e compradores de carteiras e ativos de empresas fechadas.",
+      "fontes": [
+        {"titulo": "FULL LIST: African startups, insurers and banks that failed in Q3 2026", "url": "https://nairametrics.com/2026/11/20/full-list-african-startups-insurers-and-banks-that-failed-in-q3-2026/", "data": "2026-11-20"},
+        {"titulo": "Kenya tech startup funding hits 6-year low as fallen firms dent investor trust", "url": "https://www.businessdailyafrica.com/bd/corporate/technology/kenya-tech-startup-funding-hits-6-year-low-11221254", "data": "data não confirmada"},
+        {"titulo": "Over $500m lost in two years: eight graphs that map the blind spots behind recent African startup collapses", "url": "https://launchbaseafrica.com/2026/07/30/over-500m-lost-in-two-years-eight-graphs-that-map-the-blind-spots-behind-recent-african-startup-collapses/", "data": "2026-07-30"}
+      ]
+    },
+    {
+      "titulo": "Governos africanos voltam a taxar o dinheiro no celular, e uns recuam",
+      "resumo": "O orçamento de 2027 da Zâmbia, apresentado em 6 de novembro, propôs subir de novo a taxa sobre transações de mobile money, menos de um ano depois de alta de 100% a 275% por faixa; o Gabão desistiu de taxar transações eletrônicas e o Chade propôs abolir a sua. Um estudo com dados do Findex mostra que criar a taxa reduz em cerca de 8 pontos percentuais a chance de a pessoa usar mobile money.",
+      "sinal": "regra nova",
+      "dor": "Sou comerciante ou trabalhador informal que recebe tudo pelo celular e cada transferência ficou mais cara, então volto ao dinheiro vivo e perco o histórico que me daria crédito.",
+      "quem_paga": "Operadoras de mobile money, fintechs de pagamento e crédito, e pequenos comerciantes que buscam um meio de receber mais barato.",
+      "fontes": [
+        {"titulo": "Africa is taxing the tool it wants everyone to use", "url": "https://africa.com/featuresopinion/africa-is-taxing-the-it-wants-everyone-to-use", "data": "data não confirmada"},
+        {"titulo": "Africa reworks mobile money taxes to protect digital growth", "url": "https://apanews.net/africa-reworks-mobile-money-taxes-to-protect-digital-growth/", "data": "data não confirmada"},
+        {"titulo": "Lessons from Africa: when taxing mobile money costs more than it raises", "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/lessons-from-africa-when-taxing-mobile-money-costs-more-than-it-raises/", "data": "data não confirmada"}
+      ]
+    }
+  ]
+}

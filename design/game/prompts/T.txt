@@ -1,0 +1,5 @@
+Character sprite sheet of the hero, "Taturana", a friendly wise Brazilian caterpillar, matching the attached style key exactly (ink-and-gouache storybook painting, fine warm ink line, soft gouache fill). Design: plump segmented body in warm ochre and cream with soft fuzzy tufts in ipê yellow and terracotta along the back, small stubby legs, round brass spectacles, two short antennae with tiny round tips, a kind clever smile, a tiny woven straw hat tilted on the head. Show the SAME character three times, side by side in one row, same size, same baseline, evenly spaced with wide empty gaps, nothing touching, facing right, full body:
+1) idle: upright front part, calm, hands (front legs) folded, slight smile.
+2) inspecting: leaning forward, holding a big brass magnifying glass up to one eye, eye enlarged through the lens, curious.
+3) stamping: raised front part, both front legs bringing down a chunky wooden rubber stamp, motion lines minimal, determined happy face.
+Isolated sprites on a fully transparent background, no ground, no cast shadow plate, no frame, no labels.

@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-12",
+  "data": "2026-12-12",
+  "motor": "Workers AI (gpt-oss-120b, reserva llama-3.3-70b)",
+  "status": "pronta",
+  "etapa": "fim",
+  "etapas": [
+    { "key": "coleta", "label": "Coleta de sinais", "status": "feita", "em": "2026-12-12T09:00:38Z" },
+    { "key": "pesquisa", "label": "Time de pesquisa", "status": "feita", "em": "2026-12-12T09:19:51Z" },
+    { "key": "sintese", "label": "Head de pesquisa", "status": "feita", "em": "2026-12-12T09:38:02Z" },
+    { "key": "ideias", "label": "Modelagem: ideias", "status": "feita", "em": "2026-12-12T09:59:10Z" },
+    { "key": "modelagem", "label": "Modelagem: finanças, processos, lucro", "status": "feita", "em": "2026-12-12T10:24:45Z" },
+    { "key": "marketing", "label": "Time de marketing", "status": "feita", "em": "2026-12-12T10:49:30Z" },
+    { "key": "taturana", "label": "Validação Taturana", "status": "feita", "em": "2026-12-12T11:12:08Z" },
+    { "key": "debate", "label": "Debate e segunda passada", "status": "feita", "em": "2026-12-12T11:30:00Z" },
+    { "key": "fim", "label": "Publicado", "status": "feita", "em": "2026-12-12T11:31:12Z" }
+  ],
+  "contagem": { "sinais": 1107, "pautas": 9, "ideias": 2, "aprovadas": 1, "descartadas": 1 },
+  "leitura": "A safra de café atrasou no sul de Minas e o preço do grão subiu na bolsa pela terceira semana. Cafeterias pequenas começam a trocar fornecedor no meio do mês.",
+  "pesquisa": [],
+  "dores": [],
+  "ideias": [
+    {
+      "id": "cafe-em-cooperativa",
+      "titulo": "Compra de café em cooperativa",
+      "uma_linha": "Cafeterias de um bairro juntam o pedido de grão e compram direto do produtor a cada quinze dias.",
+      "cliente": "Cafeterias independentes",
+      "dor": "O grão subiu e a cafeteria pequena compra caro por comprar pouco.",
+      "origem": [],
+      "status": "aprovada",
+      "motivo": "Passou na primeira rodada. Produtor e cafeterias existem, e o teste com cinco casas de um bairro dura um mês.",
+      "modelagem": {},
+      "marketing": {},
+      "taturana": { "rodadas": [] },
+      "debate": []
+    },
+    {
+      "id": "aluguel-de-moedor",
+      "titulo": "Aluguel de moedor profissional",
+      "uma_linha": "Moedor de café profissional alugado por mês para cafeteria que está abrindo.",
+      "cliente": "Cafeterias novas",
+      "dor": "Equipamento caro trava a abertura.",
+      "origem": [],
+      "status": "descartada",
+      "motivo": "Descartada na primeira rodada. Os fabricantes já oferecem comodato em troca da compra do grão, de graça para a cafeteria. Ninguém paga aluguel pelo que já recebe sem custo.",
+      "modelagem": {},
+      "marketing": {},
+      "taturana": { "rodadas": [] },
+      "debate": []
+    }
+  ],
+  "inicio": "2026-12-12T09:00:02Z",
+  "fim": "2026-12-12T11:31:12Z",
+  "erros": []
+}

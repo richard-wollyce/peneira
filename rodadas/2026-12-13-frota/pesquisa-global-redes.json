@@ -1,0 +1,95 @@
+{
+  "agente": "Global, ONU 2030 e redes",
+  "pautas": [
+    {
+      "titulo": "ONU admite que os Objetivos de 2030 estao fora do rumo e a ajuda externa caiu 23%",
+      "resumo": "Na declaracao do Forum Politico de Alto Nivel, em 16/07/2026, os paises reconheceram um buraco de 4 trilhoes de dolares para os ODS e a OCDE registrou queda de 23,1% na ajuda oficial ao desenvolvimento entre 2024 e 2025, puxada por EUA, Reino Unido, Alemanha, Franca e Japao. O relatorio da SDSN de 2026 diz que nenhum dos 17 objetivos esta no rumo e so 16% das metas devem ser cumpridas; a ONU ja estuda o que vem depois de 2030 e marcou nova Cupula dos ODS para 2027. Nao achei anuncio novo da ONU sobre ODS em dezembro.",
+      "sinal": "crise",
+      "dor": "Sou uma ONG ou prefeitura que vivia de doacao internacional e o dinheiro sumiu de um ano para o outro; preciso provar resultado para disputar o pouco que sobrou.",
+      "quem_paga": "ONGs, fundacoes, governos locais e empresas com metas ESG que precisam de captacao alternativa, medicao de impacto e financiamento misto.",
+      "fontes": [
+        {"titulo": "UN News: As aid dries up, countries pledge to close the $4 trillion development gap", "url": "https://news.un.org/en/story/2026/07/1167957", "data": "2026-07-16"},
+        {"titulo": "Earth.org: None of 17 UN SDGs on track to be achieved by 2030", "url": "https://earth.org/none-of-17-un-sdgs-on-track-to-be-achieved-by-2030-report-finds-2/", "data": "data nao confirmada"},
+        {"titulo": "UN DESA: Financing for Sustainable Development Report 2026", "url": "https://www.un.org/en/desa/fsdr-2026", "data": "2026-04"}
+      ]
+    },
+    {
+      "titulo": "COP31 em Antalya terminou sem o pacto principal",
+      "resumo": "A conferencia do clima, de 9 a 22/11/2026 na Turquia, nao aprovou o Pacto de Antalya por briga sobre combustiveis fosseis e financiamento climatico. Fechou 36 itens, incluindo regras de mercado de carbono do Artigo 6 e transicao justa, e abriu o segundo balanco global, que termina na COP33 em 2028.",
+      "sinal": "crise",
+      "dor": "Sou empresa ou pais exposto a clima extremo e nao sei quando nem de onde vira o dinheiro de adaptacao; ao mesmo tempo preciso entender as regras novas de credito de carbono para nao perder receita.",
+      "quem_paga": "Exportadores sujeitos a exigencias de carbono, projetos de credito de carbono, seguradoras e governos locais que precisam de plano de adaptacao.",
+      "fontes": [
+        {"titulo": "Carbon Brief: COP31 key outcomes agreed at the UN climate talks in Antalya", "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-", "data": "2026-11"},
+        {"titulo": "Hurriyet Daily News: COP31 reaches agreement on 36 issues despite final pact deadlock", "url": "https://www.hurriyetdailynews.com/amp/cop31-reaches-agreement-on-36-issues-despite-final-pact-deadlock-229779", "data": "data nao confirmada"},
+        {"titulo": "IISD: COP 31 Ends Without Antalya Pact", "url": "https://www.iisd.org/articles/statement/cop31-ends-without-antalya-pact-time-rebuild-trust", "data": "2026-11-22"}
+      ]
+    },
+    {
+      "titulo": "Google Year in Search 2026: preco do ouro e da prata, Ira e Flavio Bolsonaro e Lula no topo global",
+      "resumo": "O Google publicou em 09/12/2026 as buscas que mais subiram no ano; no mundo, as noticias foram lideradas por 'gold rate today', Ira, hantavirus e resultados de eleicao, e as pessoas por Flavio Bolsonaro e Luiz Inacio Lula da Silva. Nos EUA, 'silver price today' ficou entre as 10 buscas do ano, e consultas com mais de 15 palavras triplicaram.",
+      "sinal": "subindo",
+      "dor": "Sou pessoa comum com medo de inflacao e guerra, corro para ouro e prata sem saber onde comprar com seguranca, e fico perdido no meio da campanha eleitoral brasileira que virou assunto mundial.",
+      "quem_paga": "Corretoras e casas de metais com conteudo educativo, midia explicativa de politica, criadores de analise eleitoral.",
+      "fontes": [
+        {"titulo": "Search Engine Journal: Google Year in Search 2026", "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/", "data": "2026-12-10"},
+        {"titulo": "Google: Year in Search 2026", "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/", "data": "2026-12-09"}
+      ]
+    },
+    {
+      "titulo": "Busca virou conversa: perguntas mais longas e o dobro de perguntas de seguimento no Modo IA",
+      "resumo": "No mesmo balanco, o Google disse que consultas com mais de 15 palavras triplicaram, buscas com 'my usual' cresceram mais de cinco vezes e o Modo IA gerou mais que o dobro de perguntas de seguimento por consulta. Buscas longas de compra mais que dobraram, mas o Google nao deu a base dos numeros.",
+      "sinal": "subindo",
+      "dor": "Sou dono de negocio pequeno e meu site parou de receber clique, porque a resposta aparece pronta na IA e eu nao sei como ser citado nela.",
+      "quem_paga": "Pequenas e medias empresas, e-commerces e agencias que precisam de visibilidade em respostas de IA (o que o mercado chama de AEO ou GEO).",
+      "fontes": [
+        {"titulo": "Search Engine Journal: Google Year in Search 2026", "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/", "data": "2026-12-10"},
+        {"titulo": "Search Engine Roundtable: How and what people searched in 2026", "url": "https://seroundtable.com/google-search-trends-2026-42723.html", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "Palavras do ano falam de IA e de ser humano: slopaganda, human, mogging e maxxing",
+      "resumo": "A Oxford escolheu 'slopaganda' em 01/12/2026, propaganda de baixa qualidade feita com IA generativa e espalhada nas redes; a Cambridge escolheu 'human' em 18/11/2026 por causa do medo da IA. A Collins escolheu 'mogging' e o Dictionary.com 'maxxing', ambos girias de comparacao e de otimizar a si mesmo.",
+      "sinal": "subindo",
+      "dor": "Sou leitor e nao sei mais o que e real no feed; sou marca e meu conteudo feito com IA passa a ser lido como lixo.",
+      "quem_paga": "Veiculos e marcas que precisam provar autoria humana, plataformas de checagem e verificacao de conteudo, criadores que vendem presenca real.",
+      "fontes": [
+        {"titulo": "Smithsonian: The 2026 words of the year are here", "url": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/", "data": "2026-12-08"},
+        {"titulo": "ITV: Cambridge Dictionary names human as 2026 word of the year", "url": "https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year", "data": "2026-11-18"}
+      ]
+    },
+    {
+      "titulo": "YouTube 2026: MrBeast perde o primeiro lugar para LouisAyy e canal politico fica em segundo",
+      "resumo": "Na lista dos EUA publicada em 01/12/2026, por inscritos ganhos no ano, o comediante britanico de Shorts LouisAyy ficou em 1o, Turning Point USA em 2o e MrBeast caiu para 3o depois de seis anos no topo. O podcast mais assistido foi o politico MeidasTouch, a frente de Joe Rogan, e videos com GTA VI no titulo somaram mais de 3,5 bilhoes de views globais em 19/11.",
+      "sinal": "subindo",
+      "dor": "Sou criador ou marca e vejo que crescer agora depende de Shorts curtos e de politica; formatos caros de producao perdem para quem posta rapido e toma lado.",
+      "quem_paga": "Criadores e marcas que querem crescer em video curto e politica, produtoras de Shorts, ferramentas de edicao e corte em escala.",
+      "fontes": [
+        {"titulo": "PPC Land: MrBeast loses No. 1 on YouTube's US creator list after six years", "url": "https://ppc.land/mrbeast-loses-no-1-on-youtubes-us-creator-list-after-six-years/", "data": "2026-12-01"},
+        {"titulo": "Earlygame: A British comedian ends MrBeast's six-year run", "url": "https://earlygame.com/news/influencers/a-british-comedian-ends-mrbeasts-six-year-run-atop-youtubes-us-creator-chart", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "TikTok 2026: nostalgia de 2016 lidera e o app diz que 85% dos restaurantes esgotaram produto",
+      "resumo": "No balanco de 04/12/2026, a tendencia global do ano foi '2026 is the New 2016', a Copa do Mundo foi o maior momento e o video mais curtido dos EUA foi o lancamento da Artemis II filmado da janela de um aviao, com 22,8 milhoes de curtidas. O proprio TikTok afirma que 94% dos hits globais viralizaram la primeiro e que 85% dos restaurantes no app esgotaram um produto depois de divulgar.",
+      "sinal": "subindo",
+      "dor": "Sou dono de restaurante ou loja pequena e sei que um video pode esgotar meu estoque, mas nao sei produzir nem prever o pico de demanda.",
+      "quem_paga": "Restaurantes, lojas locais e marcas de consumo que precisam de producao de video curto e de operacao pronta para pico viral.",
+      "fontes": [
+        {"titulo": "Tubefilter: TikTok just revealed the songs, artists and videos that defined its platform in 2026", "url": "https://www.tubefilter.com/2026/12/04/tiktok-just-revealed-the-songs-artists-and-videos-that-defined-its-platform-in-2026/", "data": "2026-12-04"},
+        {"titulo": "BuzzFeed: The TikTok trends that defined 2026", "url": "https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026", "data": "data nao confirmada"}
+      ]
+    },
+    {
+      "titulo": "TikTok aposta em microdrama e busca para 2027; nos ultimos dias o feed falou de IShowSpeed, Dune e salario de CEO",
+      "resumo": "O relatorio TikTok Next 2027, de 10/12/2026, diz que a descoberta por busca guia o uso, que o app ja monetiza microdramas em serie e que 68% dos usuarios querem marcas respondendo nos comentarios. No rastreador Virlo de 10/12/2026, os temas mais vistos por hora em TikTok e Instagram foram um video do IShowSpeed (868 mil views por hora nos EUA), a estreia de Duna Parte Tres e o corte de salario de Jensen Huang, da Nvidia. Nao achei lista verificavel de trending do X nem relatorio de fim de ano do Instagram.",
+      "sinal": "nasceu",
+      "dor": "Sou marca e preciso contar historias em varios episodios e responder comentarios todo dia, mas minha equipe so sabe fazer anuncio solto.",
+      "quem_paga": "Marcas e agencias que querem series curtas e gestao de comunidade, roteiristas e produtoras de microdrama.",
+      "fontes": [
+        {"titulo": "Tubefilter: TikTok Next 2027 predictions", "url": "https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/", "data": "2026-12-10"},
+        {"titulo": "Virlo: What was trending on December 10, 2026", "url": "https://virlo.ai/trending/2026-12-10", "data": "2026-12-10"}
+      ]
+    }
+  ]
+}

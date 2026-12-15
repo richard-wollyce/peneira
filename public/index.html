@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peneira</title>
+<meta name="description" content="Todo dia, agentes de IA leem as notícias e criam ideias de negócio em 4 etapas. O método Taturana aprova ou descarta cada uma.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6EBD3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peneira">
+<meta property="og:description" content="Todo dia, agentes de IA leem as notícias e criam ideias de negócio em 4 etapas. O método Taturana aprova ou descarta cada uma.">
+<meta property="og:url" content="https://peneira.seudominio.com/">
+<meta property="og:image" content="https://peneira.seudominio.com/media/game/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Uma taturana de chapéu de palha ao lado de uma peneira de madeira, com sementes douradas caindo num cesto.">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Peneira">
+<meta name="twitter:description" content="Todo dia, agentes de IA leem as notícias e criam ideias de negócio em 4 etapas. O método Taturana aprova ou descarta cada uma.">
+<meta name="twitter:image" content="https://peneira.seudominio.com/media/game/og.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" href="fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="media/game/hero-phone.webp" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="media/game/og-arte.webp" media="(min-width: 900px)" fetchpriority="high">
+<link rel="stylesheet" href="css/peneira.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="js/mundo.js" defer></script>
+<script src="js/peneira.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#placar">Pular para o resultado</a>
+
+<header class="hud" id="topo">
+  <a class="hud__nome" href="#abertura">Peneira</a>
+  <span class="hud__zona mono" id="hud-zona" aria-hidden="true"></span>
+  <p class="hud__placar mono" id="hud-placar" aria-live="polite">carregando</p>
+  <button type="button" class="hud__minha mono" id="hud-minha" hidden>Minha pesquisa</button>
+  <a class="hud__taturana mono" href="https://taturana.me" target="_blank" rel="noopener" aria-label="Já tem uma ideia? Valide no Taturana">Já tem <span class="hud__longo">uma </span>ideia?</a>
+  <span class="hud__avanco" aria-hidden="true"></span>
+</header>
+
+<main>
+  <section class="abertura" id="abertura" aria-labelledby="abertura-titulo">
+    <picture class="abertura__arte">
+      <source media="(min-width: 900px)" srcset="media/game/og-arte.webp" width="1600" height="900">
+      <img src="media/game/hero-phone.webp" width="900" height="1600" alt="Uma taturana de chapéu de palha olha por uma lupa ao lado de uma peneira de madeira. Sementes douradas caem num cesto de palha." fetchpriority="high">
+    </picture>
+    <div class="abertura__texto" data-entra>
+      <h1 id="abertura-titulo">Peneira</h1>
+      <p class="abertura__sub">Todo dia, agentes de IA leem as notícias e criam ideias de negócio em 4 etapas: 1 pesquisa, 2 modelagem, 3 marketing, 4 aprovação pelo método Taturana.</p>
+      <div class="painel placar-dia">
+        <p class="painel__faixa painel__faixa--mata mono" id="placar-dia-rotulo">Placar do dia</p>
+        <dl class="placar-dia__numeros">
+          <div><dt>notícias</dt><dd class="mono" data-conta="sinais">0</dd></div>
+          <div><dt>temas</dt><dd class="mono" data-conta="pautas">0</dd></div>
+          <div><dt>ideias</dt><dd class="mono" data-conta="ideias">0</dd></div>
+          <div class="passou"><dt>aprovadas</dt><dd class="mono" data-conta="aprovadas">0</dd></div>
+          <div class="ficou"><dt>de fora</dt><dd class="mono" data-conta="descartadas">0</dd></div>
+        </dl>
+      </div>
+      <div id="direcionada-slot"></div>
+      <div class="abertura__acoes abertura__acoes--junto">
+        <button type="button" class="botao botao--mata" data-abre-pedido>Peneirar um nicho específico</button>
+        <a class="botao botao--ipe" href="#mundo">Ver como funciona <span class="seta" aria-hidden="true"></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mundo" id="mundo" aria-label="As 4 etapas, com as ideias de hoje">
+    <div class="mundo__tela">
+
+      <div class="zona" id="z1" aria-labelledby="z1-h">
+        <img class="camada--longe" data-zonas="0" data-src="media/game/z1-far.webp" alt="" width="1600" height="900" decoding="async">
+        <div class="meio">
+          <img class="meio__arte" data-src="media/game/z1-mid.webp" alt="" width="1600" height="900" decoding="async">
+          <div class="sobre sobre--mapa mono" id="z1-mapa" aria-hidden="true"></div>
+          <div class="bicho bicho--capivara" data-bicho="capivara" style="left:50%">
+            <img data-src="media/game/capivara-luneta.webp" data-pose="luneta" class="ativa" alt="Capivara de chapéu olhando por uma luneta" width="611" height="800">
+            <img data-src="media/game/capivara-radio.webp" data-pose="radio" alt="" width="611" height="800">
+          </div>
+        </div>
+        <div class="zona__ui" data-lado="esquerda">
+          <h2 id="z1-h">1. Pesquisa</h2>
+          <p class="zona__texto" id="z1-texto">Todo dia às 6h, agentes de IA leem notícias do Brasil e do mundo.</p>
+          <div class="painel dores-pilha">
+            <p class="painel__faixa painel__faixa--mata mono"><span>Problema</span> <span id="z1-contador"></span></p>
+            <div class="dores-pilha__cartas" id="z1-dores"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="zona" id="z2" aria-labelledby="z2-h">
+        <img class="camada--longe" data-zonas="1" data-src="media/game/z2-far.webp" alt="" width="1600" height="900" decoding="async">
+        <div class="meio">
+          <img class="meio__arte" data-src="media/game/z2-mid.webp" alt="" width="1600" height="900" decoding="async">
+          <div class="bicho bicho--tatu" data-bicho="tatu" style="left:66%">
+            <img data-src="media/game/tatu-abaco.webp" data-pose="abaco" class="ativa" alt="Tatu de avental fazendo contas num ábaco" width="753" height="800">
+            <img data-src="media/game/tatu-balanca.webp" data-pose="balanca" alt="" width="753" height="800">
+          </div>
+        </div>
+        <div class="zona__ui" data-lado="direita">
+          <h2 id="z2-h">2. Modelagem de negócio</h2>
+          <p class="zona__texto" id="z2-texto">Cada problema vira uma ideia de negócio, com dinheiro, processo, teste e lucro.</p>
+          <div class="painel">
+            <p class="painel__faixa painel__faixa--nanquim mono">A ideia com mais chance</p>
+            <div class="painel__corpo">
+              <p class="painel__titulo" id="z2-ideia"></p>
+              <dl class="linhas" id="z2-linhas"></dl>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="zona" id="z3" aria-labelledby="z3-h">
+        <img class="camada--longe" data-zonas="2" data-src="media/game/z3-far.webp" alt="" width="1600" height="900" decoding="async">
+        <div class="meio">
+          <img class="meio__arte" data-src="media/game/z3-mid.webp" alt="" width="1600" height="900" decoding="async">
+          <div class="sobre sobre--outdoor" id="z3-outdoor" aria-hidden="true"></div>
+          <div class="sobre sobre--quiosque mono" id="z3-quiosque" aria-hidden="true"></div>
+          <div class="sobre sobre--tv mono" id="z3-tv" aria-hidden="true"></div>
+          <div class="bicho bicho--tucano" data-bicho="tucano" style="left:36%">
+            <img data-src="media/game/tucano-megafone.webp" data-pose="megafone" class="ativa" alt="Tucano de colete falando num megafone" width="800" height="742">
+            <img data-src="media/game/tucano-tv.webp" data-pose="tv" alt="" width="800" height="742">
+          </div>
+        </div>
+        <div class="zona__ui" data-lado="esquerda">
+          <h2 id="z3-h">3. Marketing</h2>
+          <p class="zona__texto">Cada ideia ganha um plano de venda: redes sociais, TV e rádio, ou rua.</p>
+          <div class="painel">
+            <p class="painel__faixa painel__faixa--terra mono">Por onde começa a vender</p>
+            <div class="painel__corpo">
+              <dl class="canais" id="z3-canais"></dl>
+              <p class="painel__nota" id="z3-frase"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="zona" id="z4" aria-labelledby="z4-h">
+        <img class="camada--longe" data-zonas="3,4" data-src="media/game/z4-far.webp" alt="" width="1600" height="900" decoding="async">
+        <div class="meio">
+          <img class="meio__arte" data-src="media/game/z4-mid.webp" alt="" width="1600" height="900" decoding="async">
+          <div class="sobre sobre--livro mono" id="z4-livro" aria-hidden="true"></div>
+          <div class="sobre sobre--placa mono" id="z4-placa" aria-hidden="true"></div>
+          <div id="z4-tremor" class="tremor">
+            <div class="bicho bicho--taturana" data-bicho="taturana">
+              <img data-src="media/game/taturana-idle.webp" data-pose="idle" class="ativa" alt="Taturana de chapéu de palha e óculos redondos" width="800" height="645">
+              <img data-src="media/game/taturana-inspeciona.webp" data-pose="inspeciona" alt="" width="800" height="645">
+              <img data-src="media/game/taturana-carimba.webp" data-pose="carimba" alt="" width="800" height="645">
+            </div>
+          </div>
+        </div>
+        <div class="zona__ui" data-lado="direita">
+          <h2 id="z4-h">4. Aprovação Taturana</h2>
+          <p class="zona__texto">O método de Felipe Fontes confere cada passo e calcula a chance de não faltar nada essencial.</p>
+          <div class="painel ficha">
+            <p class="painel__faixa painel__faixa--ipe mono" id="z4-n">Ideia</p>
+            <div class="painel__corpo ficha__corpo">
+              <span class="ficha__carimbo" id="z4-carimbo"></span>
+              <p class="painel__titulo" id="z4-titulo"></p>
+              <p class="ficha__passos" id="z4-passos" aria-label="Resultado de cada passo"></p>
+              <p class="conta-linha mono" id="z4-conta"></p>
+            </div>
+          </div>
+          <ul class="legenda mono" aria-label="O que cada marca quer dizer">
+            <li><span class="marca" data-marca="✓"></span>ok</li>
+            <li><span class="marca" data-marca="?"></span>falta saber</li>
+            <li><span class="marca" data-marca="⚠"></span>alto risco</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="zona" id="z5" aria-labelledby="z5-titulo">
+        <div class="meio">
+          <img class="meio__arte" data-src="media/game/z5-mid.webp" alt="" width="1600" height="900" decoding="async">
+        </div>
+        <div class="zona__ui" data-lado="centro">
+          <h2 id="z5-titulo">Resultado</h2>
+          <p class="zona__texto" id="z5-texto"></p>
+          <div class="etiquetas" id="z5-etiquetas"></div>
+          <a class="botao botao--ipe" href="#placar">Ver todas as ideias</a>
+        </div>
+      </div>
+
+      <div class="rig" aria-label="A peneira com as ideias de hoje">
+        <div class="rig__caixa">
+          <img class="rig__cesto rig__cesto--fundo" data-src="media/game/cesto.webp" alt="" width="709" height="604">
+          <img class="rig__peneira" data-src="media/game/peneira.webp" alt="Peneira de madeira de pé" width="750" height="800">
+          <div class="rig__orbes"></div>
+          <img class="rig__cesto rig__cesto--frente" data-src="media/game/cesto.webp" alt="" width="709" height="604">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao taturana-cta" id="ja-tem-ideia" aria-labelledby="ja-tem-ideia-titulo">
+    <div class="wrap">
+      <div class="painel taturana-cta__painel">
+        <img class="taturana-cta__bicho" src="media/game/taturana-inspeciona.webp" alt="" width="400" height="400" loading="lazy">
+        <div>
+          <p class="mono taturana-cta__selo">Já tem uma ideia de negócio?</p>
+          <h2 id="ja-tem-ideia-titulo">Então você não precisa da Peneira. Teste a sua ideia no método Taturana.</h2>
+          <p>A Peneira acha o que vender. O Taturana, de Felipe Fontes, confere se a ideia que você já tem para em pé: passo a passo, recurso por recurso.</p>
+          <a class="botao botao--ipe" href="https://taturana.me" target="_blank" rel="noopener">Testar a minha ideia no Taturana</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao leitura-secao" id="hoje" aria-labelledby="hoje-titulo">
+    <div class="wrap">
+      <div class="aviso-arquivo painel" id="aviso-arquivo" hidden>
+        <p id="aviso-arquivo-texto"></p>
+        <button type="button" class="botao botao--creme" id="voltar-hoje">Voltar para hoje</button>
+      </div>
+      <h2 id="hoje-titulo">1. O que a pesquisa achou hoje</h2>
+      <div class="leitura-grade">
+        <p class="leitura" id="leitura">Carregando o resumo do dia.</p>
+        <div class="dores-caixa" id="dores"></div>
+        <div class="etapas-caixa painel" id="etapas-caixa" hidden>
+          <p class="painel__faixa painel__faixa--mata mono" id="etapas-rotulo">O trabalho do dia, passo a passo</p>
+          <div class="painel__corpo">
+            <ol class="etapas" id="etapas"></ol>
+            <p class="mono etapas__nota" id="etapas-nota" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <details class="pautas-caixa" id="pesquisa">
+        <summary class="botao botao--creme" id="pesquisa-titulo">Ver os temas e as fontes</summary>
+        <div class="agentes" id="agentes"></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="secao placar" id="placar" aria-labelledby="placar-titulo">
+    <div class="wrap">
+      <h2 id="placar-titulo">Resultado do dia</h2>
+      <p class="secao__lead" id="placar-lead">Depois da etapa 4: as ideias aprovadas e as que ficaram de fora, com o motivo. Toque numa para ver os detalhes.</p>
+      <div class="painel perfil" id="perfil" hidden>
+        <p class="painel__faixa painel__faixa--nanquim mono">Quem executa</p>
+        <p class="painel__corpo" id="perfil-texto"></p>
+      </div>
+      <div class="placar__grade">
+        <div>
+          <div class="filtro" role="group" aria-label="Filtrar ideias">
+            <button type="button" data-filtro="todas" aria-pressed="true">Todas <span class="mono" data-n="todas"></span></button>
+            <button type="button" data-filtro="aprovada" aria-pressed="false">Aprovadas <span class="mono" data-n="aprovada"></span></button>
+            <button type="button" data-filtro="descartada" aria-pressed="false">De fora <span class="mono" data-n="descartada"></span></button>
+          </div>
+          <ol class="ideias" id="ideias"><li class="vazio mono">Carregando as ideias.</li></ol>
+        </div>
+        <aside class="painel ciclo" aria-labelledby="ciclo-titulo">
+          <p class="painel__faixa painel__faixa--ipe mono" id="ciclo-titulo">Etapa 4: se a Taturana acha problema</p>
+          <div class="painel__corpo">
+            <ol class="ciclo__passos">
+              <li><span class="mono">1</span>Tudo ok: a ideia é aprovada.</li>
+              <li><span class="mono">2</span>Dúvida ou risco: a ideia volta ao time, que propõe uma correção.</li>
+              <li><span class="mono">3</span>A correção passa de novo pela Taturana. Sem correção, a ideia sai e o motivo fica escrito.</li>
+            </ol>
+            <div class="ciclo__exemplo" id="ciclo-exemplo" hidden>
+              <p class="ciclo__exemplo-nome" id="ciclo-exemplo-nome"></p>
+              <p class="conta-linha mono" id="ciclo-exemplo-conta"></p>
+            </div>
+            <p class="painel__nota">A IA estima o que cada ideia já tem e o que falta.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao direcionada" id="direcionada" aria-labelledby="direcionada-titulo">
+    <div class="wrap direcionada__grade">
+      <div>
+        <p class="direcionada__selo mono">Pesquisa direcionada</p>
+        <h2 id="direcionada-titulo">Peneire o seu nicho</h2>
+      </div>
+      <div class="painel direcionada__painel">
+        <ol class="ciclo__passos direcionada__passos">
+          <li><span class="mono">1</span>Você escreve o seu nicho ou o que você faz, em até 140 caracteres.</li>
+          <li><span class="mono">2</span><span>Você paga <span data-preco>o valor</span> por Pix ou cartão e o time inteiro procura o que você pode vender, nas mesmas 4 etapas.</span></li>
+          <li><span class="mono">3</span><span>Em cerca de 30 minutos o resultado aparece aqui e no seu <span class="junto">e-mail</span>. Só você vê.</span></li>
+        </ol>
+        <button type="button" class="botao botao--mata" data-abre-pedido>Peneirar o meu nicho</button>
+        <p class="convite__outra">Já tem uma ideia de negócio e quer saber se ela é boa? <a href="https://taturana.me" target="_blank" rel="noopener">Valide direto no método Taturana</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao arquivo" id="arquivo" aria-labelledby="arquivo-titulo">
+    <div class="wrap">
+      <h2 id="arquivo-titulo">Dias anteriores</h2>
+      <p class="secao__lead">Todo dia fica guardado, até o que deu erro.</p>
+      <ol class="edicoes" id="edicoes"><li class="mono vazio">Carregando os dias anteriores.</li></ol>
+    </div>
+  </section>
+</main>
+<div class="dica-rolar" id="dica-rolar" aria-hidden="true">
+  <span class="dica-rolar__texto mono">Role para baixo</span>
+  <span class="dica-rolar__seta"></span>
+</div>
+
+<footer class="rodape">
+  <img class="rodape__arte" src="media/game/panorama.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+  <div class="wrap rodape__linhas">
+    <p class="rodape__nome">Peneira</p>
+    <p>Aprovação pelo método Taturana v1.26, de Felipe Fontes · <a href="https://taturana.me" rel="noopener">taturana.me</a></p>
+    <p>Um projeto de Richard Wollyce</p>
+    <p class="mono" id="motor">Motor: carregando</p>
+    <p class="mono" id="custo" hidden></p>
+  </div>
+</footer>
+
+<dialog class="dossie" id="dossie" aria-labelledby="dossie-titulo">
+  <div class="dossie__barra">
+    <span class="mono" id="dossie-selo"></span>
+    <button type="button" class="botao botao--creme botao--pequeno" id="dossie-fechar">Fechar</button>
+  </div>
+  <article class="dossie__corpo" id="dossie-corpo"></article>
+</dialog>
+
+<dialog class="dossie pedido" id="pedido" aria-labelledby="pedido-titulo">
+  <div class="dossie__barra">
+    <span class="mono" id="pedido-selo">Pesquisa direcionada</span>
+    <button type="button" class="botao botao--creme botao--pequeno" id="pedido-fechar">Fechar</button>
+  </div>
+  <div class="dossie__corpo pedido__corpo">
+    <form class="pedido__form" id="pedido-form" novalidate>
+      <header class="pedido__cabeca">
+        <h2 id="pedido-titulo">Peneire o seu nicho</h2>
+        <p>O time inteiro procura o que você pode vender: pesquisa, modelagem, marketing e aprovação Taturana.</p>
+        <p class="convite__outra">Já tem a ideia pronta? <a href="https://taturana.me" target="_blank" rel="noopener">Valide direto no Taturana</a>.</p>
+      </header>
+      <div class="campo">
+        <div class="campo__topo">
+          <label for="pedido-foco">Seu nicho ou o que você faz</label>
+          <span class="campo__conta mono" id="pedido-conta" aria-live="off">0/140</span>
+        </div>
+        <textarea id="pedido-foco" name="foco" rows="3" maxlength="140" required placeholder="Digite o seu nicho ou o que você faz e a Peneira entra em ação" aria-describedby="pedido-conta"></textarea>
+      </div>
+      <div class="campo">
+        <label for="pedido-email">Seu e-mail</label>
+        <input id="pedido-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" required aria-describedby="pedido-email-nota">
+        <p class="campo__nota" id="pedido-email-nota">Para receber o resultado.</p>
+      </div>
+      <div class="pedido__preco painel">
+        <p class="painel__faixa painel__faixa--ipe mono">Quanto custa</p>
+        <div class="painel__corpo">
+          <p class="pedido__valor mono" id="pedido-valor">carregando</p>
+          <p class="painel__nota">Para peneirar a sua ideia, a gente paga os nossos agentes. Pague por Pix ou cartão.</p>
+        </div>
+      </div>
+      <p class="pedido__erro" id="pedido-erro" role="alert" hidden></p>
+      <button type="submit" class="botao botao--ipe pedido__enviar" id="pedido-enviar">Peneirar com Pix</button>
+      <button type="button" class="botao pedido__enviar pedido__cartao" id="pedido-cartao">Pagar com cartão</button>
+      <button type="button" class="pedido__link" id="pedido-ver-salvo" hidden>Ver a minha pesquisa</button>
+    </form>
+    <div class="pedido__estado" id="pedido-estado" hidden></div>
+  </div>
+</dialog>
+
+<div class="impressao" id="impressao" aria-hidden="true"></div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "agente": "Ásia, Oceania e mar",
+  "pautas": [
+    {
+      "titulo": "China exporta 30% a mais em novembro e caminha para superávit recorde",
+      "resumo": "Dados da alfândega divulgados em 8/12 mostram exportações chinesas 30,2% acima de novembro de 2025 e superávit de US$ 117,5 bilhões no mês, com US$ 1,16 trilhão no acumulado do ano. A trégua comercial com os EUA vence em 10/01/2027, mesma data em que acaba a suspensão de parte dos controles chineses sobre terras raras.",
+      "sinal": "subindo",
+      "dor": "Sou fabricante pequeno fora da China e vejo produto chinês chegando mais barato a cada mês. Ao mesmo tempo, dependo de insumo chinês e não sei se em janeiro vem tarifa nova ou corte de terras raras.",
+      "quem_paga": "Importadores e indústrias médias que compram insumo chinês; fabricantes locais que competem com produto importado e precisam de inteligência de preço e de fornecedor alternativo.",
+      "fontes": [
+        {"titulo": "China's trade surplus is on track for a record year as November exports soar (AP via AJC)", "url": "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/", "data": "2026-12-08"},
+        {"titulo": "China Extends Suspension of Rare Earth Export Controls Until January 2027 (SMM)", "url": "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-additional-rare-earth-export-controls-until-january-2027", "data": "data não confirmada"}
+      ]
+    },
+    {
+      "titulo": "Banco central da Índia sobe juro em 0,5 ponto e leva a taxa a 6%",
+      "resumo": "Em 4/12 o RBI elevou a repo de 5,50% para 6,00%, segunda alta seguida, porque a inflação passou do teto da meta. O ciclo já soma 0,75 ponto e a próxima reunião é em fevereiro de 2027.",
+      "sinal": "regra nova",
+      "dor": "Tomei crédito com juro baixo e agora a parcela sobe a cada reunião. Como pequeno comerciante indiano, pago mais caro pelo capital de giro enquanto o cliente compra menos.",
+      "quem_paga": "Pequenas empresas e famílias endividadas na Índia; fintechs e credores que precisam reprecificar carteira e renegociar dívida.",
+      "fontes": [
+        {"titulo": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance (Moneylife)", "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html", "data": "2026-12-04"},
+        {"titulo": "RBI press release", "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116", "data": "2026-12-04"}
+      ]
+    },
+    {
+      "titulo": "Ásia sem gás do Golfo: compradores de GNL fecham 2026 entre falta e preço alto",
+      "resumo": "As exportações de GNL do Catar para a Ásia caíram de 6,8 milhões de toneladas em janeiro para 0,15 milhão em agosto de 2026, e o preço JKM passou de US$ 30/MMBtu para entrega em dezembro. A S&P Global relatou em 10/12 que Japão, Coreia e Taiwan seguem presos entre segurança de suprimento e risco de Ormuz para 2027.",
+      "sinal": "crise",
+      "dor": "Tenho fábrica, restaurante ou usina que roda a gás e não sei quanto vou pagar nem se vai chegar. Na Índia, em março, restaurantes cortaram cardápio e voltaram à lenha porque faltou GLP.",
+      "quem_paga": "Indústrias e redes de alimentação dependentes de gás; distribuidoras de energia; fornecedores de equipamentos de troca de combustível (indução, elétrico, biomassa).",
+      "fontes": [
+        {"titulo": "Commodities 2027: Northeast Asia's LNG buyers caught between supply security and Hormuz risk (S&P Global)", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/121026-commodities-2027-northeast-asias-lng-buyers-caught-between-supply-security-and-hormuz-risk", "data": "2026-12-10"},
+        {"titulo": "LNG markets and Iran war (IEEFA)", "url": "https://ieefa.org/resources/lng-markets-and-iran-war", "data": "data não confirmada"},
+        {"titulo": "Commercial LPG shortage hits restaurants (Business Today)", "url": "https://www.businesstoday.in/amp/india/story/commercial-lpg-shortage-hits-restaurants-hotels-in-mumbai-chennai-bengaluru-warn-kitchens-may-shut-soon-519799-2026-03-10", "data": "2026-03-10"}
+      ]
+    },
+    {
+      "titulo": "Proibição de redes sociais para menores de 16 anos na Austrália completa um ano com resultado incerto",
+      "resumo": "A lei fez um ano em 10/12; o governo multou o TikTok, primeira penalidade da lei, e a Meta diz ter removido mais de 1,5 milhão de contas de menores. Mesmo assim, a fatia de menores de 16 com conta caiu só de 49% para 42% nos primeiros seis meses, e o Reino Unido anunciou regra parecida a partir de maio.",
+      "sinal": "regra nova",
+      "dor": "Como plataforma ou app, preciso provar a idade do usuário sem perder cliente nem violar privacidade. Como pai, a lei existe mas meu filho continua entrando.",
+      "quem_paga": "Redes sociais, apps e jogos que atendem jovens em países que copiam a regra; escolas e pais que querem controle real de uso.",
+      "fontes": [
+        {"titulo": "One year on, has Australia's social media ban for under-16s worked? (Al Jazeera)", "url": "https://aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked", "data": "2026-12-09"},
+        {"titulo": "Australia marks first year of world first teen social media ban with mixed results (The Standard)", "url": "https://www.thestandard.com.hk/world/article/350979/Australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results", "data": "data não confirmada"}
+      ]
+    },
+    {
+      "titulo": "Austrália mantém juro em 4,85% depois de cinco altas em 2026",
+      "resumo": "O RBA manteve a taxa em 4,85% em 8/12, maior nível em 18 anos, citando combustível caro pela guerra no Oriente Médio e desemprego em alta. O banco espera inflação acima de 3% na maior parte de 2027, e Westpac só vê o primeiro corte em agosto de 2027.",
+      "sinal": "crise",
+      "dor": "Tenho hipoteca na Austrália e a parcela subiu cinco vezes em um ano, sem previsão de alívio antes do segundo semestre de 2027.",
+      "quem_paga": "Mutuários e pequenos negócios australianos; corretores de crédito e serviços de refinanciamento e controle de orçamento doméstico.",
+      "fontes": [
+        {"titulo": "RBA's last hold of the year comes with a catch (Westpac)", "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/amp/", "data": "2026-12-08"},
+        {"titulo": "RBA leaves cash rate unchanged at 4.85%, as widely expected (investingLive)", "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/", "data": "2026-12-08"}
+      ]
+    },
+    {
+      "titulo": "Tráfego no Estreito de Ormuz segue 80% abaixo do nível de antes da guerra",
+      "resumo": "A agência britânica UKMTO contou 161 travessias entre 3 e 9/12 e registra 197 incidentes marítimos na região desde o início de 2026. Ataques quase diários e a desconfiança das seguradoras impedem a volta dos petroleiros, segundo relatos de 4 a 11/12.",
+      "sinal": "crise",
+      "dor": "Como armador ou trading, não consigo seguro nem rota previsível pelo Golfo. Como comprador de petróleo, gás ou fertilizante, pago o frete mais longo e o prêmio de risco.",
+      "quem_paga": "Tradings de energia e fertilizantes, armadores, seguradoras marítimas e importadores que precisam de monitoramento de risco e rota.",
+      "fontes": [
+        {"titulo": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency (aNews)", "url": "https://www.anews.com.tr/middle-east/2026/12/11/strait-of-hormuz-shipping-traffic-down-80-from-pre-war-levels-uk-maritime-agency", "data": "2026-12-11"},
+        {"titulo": "Why are attacks intensifying in the Strait of Hormuz and what's next? (Al Jazeera)", "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next", "data": "2026-12-04"},
+        {"titulo": "Strait of Hormuz Brief: 03 December, 2026 (Lloyd's List Intelligence)", "url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026", "data": "2026-12-03"}
+      ]
+    },
+    {
+      "titulo": "Frete Ásia-Europa dispara e só 6,4% dos navios chegam no prazo",
+      "resumo": "Segundo a Xeneta, em 10/12 o contêiner de 40 pés Extremo Oriente-Costa Oeste dos EUA custava cerca de US$ 6.995 e o Ásia-Norte da Europa subiu 3,5% na semana, com pontualidade de 6,4% em dezembro. A Freightos relatou alta de mais de 50% no Ásia-Mediterrâneo desde meados de novembro.",
+      "sinal": "subindo",
+      "dor": "Importo da Ásia e não sei quando a carga chega nem quanto vai custar o próximo embarque. Se perco a saída de dezembro, a carga cai na janela cheia de janeiro antes do Ano Novo Chinês.",
+      "quem_paga": "Importadores e e-commerces que trazem mercadoria da Ásia; agentes de carga que precisam de cotação e rastreio confiáveis.",
+      "fontes": [
+        {"titulo": "Xeneta weekly ocean container shipping market update, December 11, 2026 (AJOT)", "url": "https://www.ajot.com/news/xeneta-weekly-ocean-container-shipping-market-update-december-11-2026", "data": "2026-12-11"},
+        {"titulo": "Freightos Weekly Update: Asia-Europe ocean rates climbing while transpac cools (AJOT)", "url": "https://www.ajot.com/news/freightos-weekly-update-asia-europe-ocean-rates-climbing-while-transpac-cools", "data": "data não confirmada"},
+        {"titulo": "C.H. Robinson Edge Report, December 2026, ocean", "url": "https://www.chrobinson.com/en-us/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/ocean/", "data": "2026-12-03"}
+      ]
+    },
+    {
+      "titulo": "Super El Niño se mantém muito forte e esvazia a pesca de anchoveta",
+      "resumo": "A NOAA disse em 10/12 que há 96% de chance de um El Niño muito forte até janeiro, com pico em um ou dois meses. O Peru cancelou a segunda temporada de anchoveta de 2026, e o setor pesqueiro estima perder US$ 3 bilhões em exportação; farinha de peixe chegou a cerca de US$ 2.500 a tonelada em maio.",
+      "sinal": "crise",
+      "dor": "Crio salmão, camarão ou porco e a farinha e o óleo de peixe da ração ficaram escassos e caros. Como pescador, o cardume foi para águas mais frias e fundas e eu fiquei sem temporada.",
+      "quem_paga": "Aquicultores e fabricantes de ração; indústria de suplementos de ômega 3; seguradoras agrícolas e produtores expostos à seca e chuva do El Niño na Ásia e na Austrália.",
+      "fontes": [
+        {"titulo": "NOAA lowers chance of historic-strength El Niño to 25%, but very strong event remains likely (Watchers)", "url": "https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/", "data": "2026-12-10"},
+        {"titulo": "Peru cancels second anchovy fishing season amidst unprecedented El Niño event (NutraIngredients)", "url": "https://www.nutraingredients.com/Article/2026/10/19/peru-cancels-second-anchovy-fishing-season-amidst-unprecedented-el-nino-event/", "data": "2026-10-19"},
+        {"titulo": "Tiny fish is moving to cooler waters. That's a giant problem (Boston Globe)", "url": "https://www.bostonglobe.com/2026/12/04/world/tiny-fish-is-moving-cooler-waters-thats-giant-problem/", "data": "2026-12-04"}
+      ]
+    }
+  ]
+}

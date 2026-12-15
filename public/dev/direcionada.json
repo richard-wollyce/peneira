@@ -1,0 +1,10 @@
+{
+ "_nota": "Fixture de ?dev para a pesquisa direcionada. O QR é um desenho, não um Pix de verdade.",
+ "valor": 50,
+ "foco": "Marmita congelada saudável para quem trabalha em casa em Curitiba",
+ "pix": {
+  "qr_base64": "iVBORw0KGgoAAAANSUhEUgAAAK4AAACuCAAAAACKZ2kyAAABfklEQVR42u3aUa7DIAwEwN6k9z9l3wGeEq1NGpxq+KyiMvCB8JrX51HjhYuLi4uLizuA+45H8v3/b1bmwsXF3cs9P0rOuQmxNxcuLu4E7jkln2B92bi4uE/kVo8zXFzc3+b2ji1cXNzncqtXkzzyGFGr4eLiFrnVEPNomuSKc2u+i4uL2+KujJw1oieMi4sbc3tXnCNcjk6iE1xc3F3cJOjMY9OVxszR77i4uLu4VUT1upNvCi4u7gTuenFSLYSqpREuLu4Ebu/ZZe+Kk9BxcXHv5/aizyTy6C0MFxd3DjcPRquHV15KlZusuLi4X+NWGx7VJfVKI1xc3AncvBTpXXqSucq1Gi4u7te4vWC02hRJWjK4uLhzuFc95s7/s7pBuLi4u7h5A/WqZxn54YiLi7uXm1Py8malYYOLi/ssbrXFkkQhl6U4uLi4W7nrbdSkKMLFxd3LzY+qPAxN2rfnW4OLi7uLW31KtRKzVhu0uLi493PnD1xcXFxcXNxN4w920Avtj+m1WwAAAABJRU5ErkJggg==",
+  "copia_cola": "00020101021226830014br.gov.bcb.pix2561teste.exemplo.invalid/pix/v2/cobv/0000000000000000000000005204000053039865406050.005802BR5907PENEIRA6009SAO PAULO62070503***6304ABCD",
+  "expira": null
+ }
+}

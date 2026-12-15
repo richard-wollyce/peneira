@@ -1,0 +1,34 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "peneira",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-09-01",
+	"compatibility_flags": ["nodejs_compat"],
+	"workers_dev": false,
+	"preview_urls": false,
+	// Domínio próprio: "routes": [{ "pattern": "peneira.seudominio.com", "custom_domain": true }],
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		"html_handling": "auto-trailing-slash",
+		"run_worker_first": ["/api/*"]
+	},
+	"ai": { "binding": "AI" },
+	// Motor das rodadas: Gemini pela Interactions API. A chave é o segredo GEMINI_API_KEY.
+	"vars": { "GEMINI_MODEL": "gemini-4-hydrogen" },
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "peneira",
+			// Crie com `npx wrangler d1 create peneira` e cole o id aqui.
+			"database_id": "COLE-AQUI-O-ID-DO-D1",
+			"migrations_dir": "migrations"
+		}
+	],
+	// Segredos, nunca neste arquivo: ADMIN_TOKEN (rotas /api/op/*) e GEMINI_API_KEY.
+	"triggers": {
+		// A cada minuto o cron avança uma etapa de cada rodada em andamento (a diária e as direcionadas). A diária nasce às 09:00 UTC.
+		"crons": ["* * * * *"]
+	},
+	"observability": { "enabled": true }
+}

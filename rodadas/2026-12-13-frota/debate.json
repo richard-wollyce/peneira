@@ -1,0 +1,936 @@
+[
+ {
+  "indice": 0,
+  "falas": [
+   {
+    "time": "modelagem",
+    "fala": "A conta cai porque falta quem assina. Um contador pago por lote assinado custa pouco perto de R$ 1,20 por item. Se o fundador liga para 10 contadores com CRC esta semana, um contrato até 28/12 é factível."
+   },
+   {
+    "time": "marketing",
+    "fala": "Prospectar 40 escritórios frios em dezembro não funciona. O contador parceiro apresenta o serviço a quem já confia nele. O LinkedIn vira prova depois do primeiro lote."
+   },
+   {
+    "time": "processos",
+    "fala": "O contador muda de falta para fraco com ação, dono e prazo. A janela de 1/1 não cabe mais, então a oferta passa para janeiro a março. Essa demanda depois da virada é estimativa e virou lacuna."
+   }
+  ],
+  "tem_saida": true,
+  "saida": "O fundador fecha um contador com CRC pago por lote até 28/12 e o piloto começa pela rede desse contador. A oferta sai de dezembro e vira revisão de cadastro de janeiro a março, com a demanda marcada como desconhecida.",
+  "passos": [
+   {
+    "n": 1,
+    "passo": "Fechar parceria com um contador que assina a revisão, pago por lote",
+    "recursos": [
+     "contador responsável técnico",
+     "conta para receber pagamento"
+    ]
+   },
+   {
+    "n": 2,
+    "passo": "Estudar as regras de classificação da CBS e do novo regulamento",
+    "recursos": [
+     "conhecimento de classificação fiscal"
+    ]
+   },
+   {
+    "n": 3,
+    "passo": "Oferecer o piloto aos escritórios que já conhecem o contador parceiro",
+    "recursos": [
+     "relação de confiança com escritórios",
+     "atenção do contador em janeiro",
+     "lista de escritórios contábeis"
+    ]
+   },
+   {
+    "n": 4,
+    "passo": "Receber o cadastro exportado com termo de confidencialidade",
+    "recursos": [
+     "planilha de cadastro do cliente",
+     "termo de confidencialidade"
+    ]
+   },
+   {
+    "n": 5,
+    "passo": "Revisar NCM, NBS e classificação item por item",
+    "recursos": [
+     "habilidade de planilha",
+     "conhecimento de classificação fiscal",
+     "alíquota final da CBS",
+     "computador e planilha"
+    ]
+   },
+   {
+    "n": 6,
+    "passo": "Entregar a planilha corrigida e cobrar por item, de janeiro a março",
+    "recursos": [
+     "janela da transição em 2027",
+     "conta para receber pagamento",
+     "ferramenta oficial da CBS estável"
+    ]
+   }
+  ],
+  "recursos": [
+   {
+    "nome": "conhecimento de classificação fiscal",
+    "tipo": "conhecimento",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Quem parte do zero aprende o básico em duas semanas; o parceiro contador cobre o que faltar."
+   },
+   {
+    "nome": "contador responsável técnico",
+    "tipo": "papel",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Sem alguém com CRC assumindo a revisão, o escritório não confia. Ação: o fundador liga para 10 contadores com CRC ativo da própria rede e do LinkedIn e oferece pagamento por lote assinado. Prazo: um contrato fechado até 28/12. Fica fraco até a assinatura."
+   },
+   {
+    "nome": "relação de confiança com escritórios",
+    "tipo": "relação",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "O escritório entrega dados de cliente. O piloto começa pelos escritórios que já conhecem o contador parceiro, apresentados por ele. Fica fraco até o primeiro lote pago."
+   },
+   {
+    "nome": "lista de escritórios contábeis",
+    "tipo": "acesso",
+    "importancia": "importante",
+    "estado": "desconhecido",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Dá para montar com CRC, Google Maps e LinkedIn."
+   },
+   {
+    "nome": "atenção do contador em janeiro",
+    "tipo": "atenção",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Janeiro tem a primeira apuração com a CBS. A mensagem precisa caber em 20 segundos."
+   },
+   {
+    "nome": "planilha de cadastro do cliente",
+    "tipo": "insumo",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Depende de o ERP exportar. Formato varia."
+   },
+   {
+    "nome": "termo de confidencialidade",
+    "tipo": "condição",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Exigência da LGPD na prática. Um modelo de advogado resolve em dias."
+   },
+   {
+    "nome": "alíquota final da CBS",
+    "tipo": "informação",
+    "importancia": "importante",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "O Senado tem até 15/12. A revisão de classificação anda sem ela."
+   },
+   {
+    "nome": "ferramenta oficial da CBS estável",
+    "tipo": "condição",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Profissionais relatam instabilidade desde 20/11. Fora do controle de quem empreende."
+   },
+   {
+    "nome": "habilidade de planilha",
+    "tipo": "habilidade",
+    "importancia": "essencial",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Procv, filtros e validação de dados bastam."
+   },
+   {
+    "nome": "computador e planilha",
+    "tipo": "utensílio",
+    "importancia": "essencial",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Qualquer notebook serve."
+   },
+   {
+    "nome": "janela da transição em 2027",
+    "tipo": "tempo",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Hoje é 13/12 e o contador parceiro só fecha perto do fim do mês. A urgência de 1/1 se perde. A oferta passa a ser a revisão de cadastro de janeiro a março. Que essa demanda continua em 2027 é estimativa da modelagem, sem dado."
+   },
+   {
+    "nome": "conta para receber pagamento",
+    "tipo": "dinheiro",
+    "importancia": "importante",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Pix como MEI ou pessoa física no piloto."
+   }
+  ],
+  "lacunas": [
+   {
+    "lacuna": "Quantos escritórios ainda não revisaram o cadastro dos clientes.",
+    "dado_que_fecha": "Enquete curta com 40 escritórios na primeira semana de prospecção."
+   },
+   {
+    "lacuna": "Em que formato os ERPs mais usados por pequenas empresas exportam o cadastro.",
+    "dado_que_fecha": "Pedir uma exportação de amostra a 5 escritórios antes de fechar preço."
+   },
+   {
+    "lacuna": "Se escritórios ainda pagam por revisão de cadastro depois de 1/1.",
+    "dado_que_fecha": "Perguntar aos 10 primeiros escritórios do piloto se o cadastro dos clientes já foi revisado e quanto falta."
+   }
+  ]
+ },
+ {
+  "indice": 1,
+  "falas": [
+   {
+    "time": "modelagem",
+    "fala": "A triagem de R$ 2.500 não depende de advogado. O advogado entra no parecer e na CPR de cada acordo, e pode ser pago por contrato fechado. O êxito de 4% cobre esse custo se a revenda recuperar algo."
+   },
+   {
+    "time": "marketing",
+    "fala": "Dezembro tem colheita precoce e fechamento de ano. A visita à cidade polo fica para janeiro, com a amostra de 30 devedores na mão. A porta de entrada continua a associação comercial."
+   },
+   {
+    "time": "processos",
+    "fala": "O advogado sobe de falta para fraco porque a busca tem dono, canal e prazo até 10/01. A entrega foi separada: primeiro a lista, depois a CPR. A conta vai de 47% para 75%."
+   }
+  ],
+  "tem_saida": true,
+  "saida": "O fundador contrata parecer e modelo de CPR de um agrarista da cidade polo até 10/01, e a primeira entrega vira só a lista ordenada de devedores. A CPR entra caso a caso, quando a revenda fecha acordo.",
+  "passos": [
+   {
+    "n": 1,
+    "passo": "Estudar a Lei 15.577 e a regulamentação do CMN",
+    "recursos": [
+     "conhecimento de crédito rural",
+     "texto da regulamentação da lei"
+    ]
+   },
+   {
+    "n": 2,
+    "passo": "Contratar parecer e modelo de CPR de advogado agrarista por preço fechado",
+    "recursos": [
+     "advogado agrarista parceiro",
+     "dinheiro para começar"
+    ]
+   },
+   {
+    "n": 3,
+    "passo": "Visitar revendas de uma cidade polo em janeiro com amostra de triagem",
+    "recursos": [
+     "acesso a donos de revenda",
+     "carro e tempo de estrada",
+     "atenção do dono da revenda"
+    ]
+   },
+   {
+    "n": 4,
+    "passo": "Receber a carteira vencida e cruzar com os critérios da lei",
+    "recursos": [
+     "carteira de devedores da revenda",
+     "habilidade de análise de crédito"
+    ]
+   },
+   {
+    "n": 5,
+    "passo": "Entregar só a lista ordenada de devedores com chance de acordo",
+    "recursos": [
+     "relação com a revenda"
+    ]
+   },
+   {
+    "n": 6,
+    "passo": "Formalizar cada acordo com CPR nova pelo advogado parceiro e cobrar o êxito",
+    "recursos": [
+     "advogado agrarista parceiro",
+     "contrato de êxito"
+    ]
+   }
+  ],
+  "recursos": [
+   {
+    "nome": "conhecimento de crédito rural",
+    "tipo": "conhecimento",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Quem nunca trabalhou com CPR e Pronamp leva semanas para dominar. Um ex-gerente de banco rural supre."
+   },
+   {
+    "nome": "texto da regulamentação da lei",
+    "tipo": "informação",
+    "importancia": "importante",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "A lei saiu em 8/12. Os detalhes de enquadramento podem depender de norma do CMN ainda não vista."
+   },
+   {
+    "nome": "advogado agrarista parceiro",
+    "tipo": "papel",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Parecer, acordo e CPR nova precisam de advogado. Ação: o fundador procura 5 advogados agraristas da cidade polo pela subseção da OAB e pela associação comercial e contrata parecer e modelo de CPR por preço fechado. Prazo: até 10/01. Fica fraco até o contrato."
+   },
+   {
+    "nome": "acesso a donos de revenda",
+    "tipo": "acesso",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Quem é de fora da região não entra. Associação comercial ou cooperativa abre a porta."
+   },
+   {
+    "nome": "carteira de devedores da revenda",
+    "tipo": "insumo",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Revenda pequena controla em caderno ou planilha. A qualidade do dado define o trabalho."
+   },
+   {
+    "nome": "habilidade de análise de crédito",
+    "tipo": "habilidade",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Ler contrato, garantia e histórico de pagamento."
+   },
+   {
+    "nome": "atenção do dono da revenda",
+    "tipo": "atenção",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Dezembro tem colheita de soja precoce em parte do país e fechamento de ano. As visitas ficam para janeiro."
+   },
+   {
+    "nome": "contrato de êxito",
+    "tipo": "condição",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Modelo de advogado resolve em dias."
+   },
+   {
+    "nome": "relação com a revenda",
+    "tipo": "relação",
+    "importancia": "importante",
+    "estado": "falta",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Confiança para abrir a lista de devedores. Nasce da primeira amostra."
+   },
+   {
+    "nome": "carro e tempo de estrada",
+    "tipo": "infraestrutura",
+    "importancia": "importante",
+    "estado": "desconhecido",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Visita presencial pesa no agro."
+   },
+   {
+    "nome": "dinheiro para começar",
+    "tipo": "dinheiro",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Até R$ 8 mil para parecer e viagens (estimativa)."
+   }
+  ],
+  "lacunas": [
+   {
+    "lacuna": "Quanto da carteira de uma revenda média está com produtor que se enquadra na lei.",
+    "dado_que_fecha": "A amostra gratuita de 30 devedores em 3 revendas."
+   },
+   {
+    "lacuna": "Se a regulamentação muda os critérios de enquadramento descritos na notícia.",
+    "dado_que_fecha": "Leitura da lei publicada e de qualquer resolução do CMN posterior a 8/12."
+   },
+   {
+    "lacuna": "Se a revenda média já tem advogado de cobrança que formalizaria a CPR sem o parceiro.",
+    "dado_que_fecha": "Pergunta direta nas visitas às 15 revendas do teste."
+   }
+  ]
+ },
+ {
+  "indice": 2,
+  "falas": [
+   {
+    "time": "modelagem",
+    "fala": "A mensalidade de R$ 290 se sustenta sem advogado. A habilitação de R$ 1.500 só aparece quando um cliente do assinante pede recuperação. Dá para vender a vigilância primeiro e contratar o advogado em paralelo."
+   },
+   {
+    "time": "marketing",
+    "fala": "As mesmas listas de credores dão o nome dos fornecedores e dos advogados que já atuam nesses casos. A ligação para o fornecedor abre com o calote que ele já sofreu. Quem já perdeu dinheiro escuta."
+   },
+   {
+    "time": "processos",
+    "fala": "O advogado sobe de falta para fraco: a lista de nomes sai dos autos, o fundador liga e fecha em 15 dias. A ordem mudou e a vigilância vem antes da habilitação. A conta vai de 47% para 75%."
+   }
+  ],
+  "tem_saida": true,
+  "saida": "A primeira versão vende só a vigilância, e o fundador fecha um advogado de insolvência tirado dos próprios autos em 15 dias, antes da primeira habilitação. O risco de o advogado da empresa já fazer isso continua no teste.",
+  "passos": [
+   {
+    "n": 1,
+    "passo": "Ler as listas públicas de credores das recuperações do varejo",
+    "recursos": [
+     "listas de credores nos processos",
+     "tempo de leitura"
+    ]
+   },
+   {
+    "n": 2,
+    "passo": "Assinar serviço de consulta a diários e protestos",
+    "recursos": [
+     "fonte de dados de diários e protestos",
+     "dinheiro para começar"
+    ]
+   },
+   {
+    "n": 3,
+    "passo": "Ligar para fornecedores das listas e vender só a vigilância",
+    "recursos": [
+     "contato dos fornecedores",
+     "atenção do dono do fornecedor"
+    ]
+   },
+   {
+    "n": 4,
+    "passo": "Monitorar os CNPJs dos clientes e mandar alertas semanais",
+    "recursos": [
+     "fonte de dados de diários e protestos",
+     "rotina de monitoramento"
+    ]
+   },
+   {
+    "n": 5,
+    "passo": "Fechar honorário por habilitação com advogado tirado dos próprios autos",
+    "recursos": [
+     "advogado de insolvência parceiro",
+     "dinheiro para começar"
+    ]
+   },
+   {
+    "n": 6,
+    "passo": "Habilitar o crédito quando um cliente pedir recuperação",
+    "recursos": [
+     "advogado de insolvência parceiro",
+     "documentos do crédito do fornecedor"
+    ]
+   }
+  ],
+  "recursos": [
+   {
+    "nome": "advogado de insolvência parceiro",
+    "tipo": "papel",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Habilitação de crédito exige advogado. Ação: o fundador tira dos autos das recuperações do varejo os nomes de advogados que representam credores, liga para 10 e fecha honorário por habilitação. Prazo: 15 dias. Fica fraco até o contrato."
+   },
+   {
+    "nome": "fonte de dados de diários e protestos",
+    "tipo": "informação",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Existem serviços pagos de monitoramento processual. Preço e cobertura a confirmar."
+   },
+   {
+    "nome": "listas de credores nos processos",
+    "tipo": "acesso",
+    "importancia": "importante",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Processos de recuperação costumam ter lista de credores nos autos. Acesso varia por tribunal."
+   },
+   {
+    "nome": "contato dos fornecedores",
+    "tipo": "acesso",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Nome da empresa vem na lista; telefone vem do CNPJ e do site."
+   },
+   {
+    "nome": "atenção do dono do fornecedor",
+    "tipo": "atenção",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Quem já perdeu dinheiro escuta. Quem nunca perdeu adia."
+   },
+   {
+    "nome": "rotina de monitoramento",
+    "tipo": "habilidade",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Disciplina semanal de leitura e alerta. Aprende-se em poucos dias."
+   },
+   {
+    "nome": "documentos do crédito do fornecedor",
+    "tipo": "insumo",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Notas, duplicatas e pedidos. Fornecedor desorganizado atrasa a habilitação."
+   },
+   {
+    "nome": "tempo de leitura",
+    "tipo": "tempo",
+    "importancia": "importante",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Algumas horas por semana no começo."
+   },
+   {
+    "nome": "dinheiro para começar",
+    "tipo": "dinheiro",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Até R$ 6 mil (estimativa)."
+   }
+  ],
+  "lacunas": [
+   {
+    "lacuna": "Quanto custa e o que cobre um serviço de monitoramento de diários por CNPJ.",
+    "dado_que_fecha": "Cotação com 3 fornecedores de dados jurídicos."
+   },
+   {
+    "lacuna": "Quantos fornecedores médios das listas de credores já têm advogado cuidando do caso.",
+    "dado_que_fecha": "As 50 ligações do teste."
+   }
+  ]
+ },
+ {
+  "indice": 3,
+  "falas": [
+   {
+    "time": "modelagem",
+    "fala": "R$ 120 por roça só se paga se o comprador exigir polígono medido em campo. Pelo texto do regulamento europeu 2023/1115, área de até 4 hectares pode ser informada por um ponto, a conferir na versão revisada. Para a roça pequena, a cooperativa tira esse ponto com o próprio técnico."
+   },
+   {
+    "time": "marketing",
+    "fala": "Acesso ao gerente e relação com a cooperativa são o mesmo portão e estão os dois em falta. Sindicato e evento de café não abrem porta em 30 dias, ainda mais em dezembro. Não achamos uma ação com dono e prazo."
+   },
+   {
+    "time": "processos",
+    "fala": "Os dois recursos em falta caem juntos, então nenhum substitui o outro. Sem ação concreta, o estado não pode subir. A conta fica em 21%."
+   }
+  ],
+  "tem_saida": false,
+  "saida": "Ninguém tem como chegar à cooperativa em 30 dias, e os dois recursos em falta dependem da mesma porta. Além disso, a roça pequena pode bastar com um ponto de GPS que a própria cooperativa coleta, o que tira o valor da medição paga (regra a conferir na versão revisada do regulamento europeu).",
+  "passos": [
+   {
+    "n": 1,
+    "passo": "Aprender o formato de geolocalização que o sistema europeu aceita",
+    "recursos": [
+     "formato exigido pelo comprador europeu",
+     "conhecimento de geoprocessamento"
+    ]
+   },
+   {
+    "n": 2,
+    "passo": "Fechar piloto com uma cooperativa de café ou cacau",
+    "recursos": [
+     "acesso a gerente de cooperativa",
+     "relação com a cooperativa"
+    ]
+   },
+   {
+    "n": 3,
+    "passo": "Montar a dupla de campo com celular e app de GPS",
+    "recursos": [
+     "dupla de campo",
+     "celulares com GPS"
+    ]
+   },
+   {
+    "n": 4,
+    "passo": "Medir o perímetro de cada roça com o produtor presente",
+    "recursos": [
+     "autorização do produtor",
+     "estradas transitáveis",
+     "atenção do produtor"
+    ]
+   },
+   {
+    "n": 5,
+    "passo": "Conferir cada polígono contra mapas públicos de desmatamento",
+    "recursos": [
+     "mapas públicos de desmatamento",
+     "conhecimento de geoprocessamento"
+    ]
+   },
+   {
+    "n": 6,
+    "passo": "Entregar os arquivos e cobrar por propriedade",
+    "recursos": [
+     "aceite do comprador europeu",
+     "dinheiro para o primeiro lote"
+    ]
+   }
+  ],
+  "recursos": [
+   {
+    "nome": "formato exigido pelo comprador europeu",
+    "tipo": "informação",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Cada importador pode pedir um formato. Se descobre com uma ligação ao comprador da cooperativa."
+   },
+   {
+    "nome": "conhecimento de geoprocessamento",
+    "tipo": "conhecimento",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "QGIS básico se aprende em duas semanas. Um técnico agrícola ou geógrafo recém-formado supre."
+   },
+   {
+    "nome": "acesso a gerente de cooperativa",
+    "tipo": "acesso",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Sem indicação, a cooperativa não abre. Sindicato rural e eventos de café ajudam."
+   },
+   {
+    "nome": "relação com a cooperativa",
+    "tipo": "relação",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "O produtor só deixa medir se a cooperativa pedir."
+   },
+   {
+    "nome": "dupla de campo",
+    "tipo": "papel",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Dois técnicos da própria região, contratados por diária."
+   },
+   {
+    "nome": "celulares com GPS",
+    "tipo": "utensílio",
+    "importancia": "essencial",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Celular comum mede com erro de poucos metros. Suficiente para roça pequena, a confirmar com o comprador."
+   },
+   {
+    "nome": "autorização do produtor",
+    "tipo": "condição",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Termo simples assinado na visita. Dados de localização entram na LGPD."
+   },
+   {
+    "nome": "estradas transitáveis",
+    "tipo": "condição",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Dezembro e janeiro são meses de chuva em parte das regiões de café e cacau."
+   },
+   {
+    "nome": "atenção do produtor",
+    "tipo": "atenção",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Visita marcada pela cooperativa evita roça vazia."
+   },
+   {
+    "nome": "mapas públicos de desmatamento",
+    "tipo": "informação",
+    "importancia": "essencial",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "PRODES e MapBiomas são abertos."
+   },
+   {
+    "nome": "aceite do comprador europeu",
+    "tipo": "condição",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Se o comprador recusar o arquivo, o serviço perde valor."
+   },
+   {
+    "nome": "dinheiro para o primeiro lote",
+    "tipo": "dinheiro",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Até R$ 10 mil (estimativa) antes do primeiro pagamento."
+   }
+  ],
+  "lacunas": [
+   {
+    "lacuna": "Se compradores europeus aceitam o polígono do CAR sem medição em campo.",
+    "dado_que_fecha": "Pergunta direta a dois importadores via cooperativa."
+   },
+   {
+    "lacuna": "Quantas cooperativas brasileiras de café e cacau já têm o polígono de todos os produtores.",
+    "dado_que_fecha": "Ligação para 10 cooperativas exportadoras."
+   }
+  ]
+ },
+ {
+  "indice": 4,
+  "falas": [
+   {
+    "time": "modelagem",
+    "fala": "O kit promete uma colônia que se mantém na propriedade. Só um ciclo completo, de ovo a ovo, prova isso, e esse ciclo leva mais de 30 dias. Vender antes é vender uma colônia que pode morrer."
+   },
+   {
+    "time": "marketing",
+    "fala": "Dá para abrir pré-venda com sinal e entrega em fevereiro, e isso mede interesse. O vídeo do passo a passo precisa do ciclo pronto. Sem ele, a pré-venda vende uma promessa sem prova."
+   },
+   {
+    "time": "processos",
+    "fala": "Pensamos em engordar larva jovem comprada para medir a produção em menos de 30 dias. Isso depende do fornecedor de colônia, que ninguém confirmou que existe no Brasil em pequena escala. O passo 2 continua sem chegar a tempo."
+   }
+  ],
+  "tem_saida": false,
+  "saida": "O ciclo completo que prova o kit não cabe em 30 dias, e o atalho de engordar larva comprada depende de um fornecedor que ninguém confirmou. A ideia volta quando houver fornecedor com prazo de entrega e um ciclo fechado em casa.",
+  "passos": [
+   {
+    "n": 1,
+    "passo": "Comprar a colônia inicial de mosca soldado-negro",
+    "recursos": [
+     "fornecedor de colônia inicial",
+     "dinheiro para começar"
+    ]
+   },
+   {
+    "n": 2,
+    "passo": "Rodar um ciclo completo em casa e medir a produção",
+    "recursos": [
+     "conhecimento de criação de larva",
+     "espaço coberto e ventilado",
+     "tempo do ciclo"
+    ]
+   },
+   {
+    "n": 3,
+    "passo": "Confirmar com o MAPA as regras para uso na própria propriedade",
+    "recursos": [
+     "regra do MAPA para alimentação animal"
+    ]
+   },
+   {
+    "n": 4,
+    "passo": "Gravar o passo a passo e abrir a pré-venda",
+    "recursos": [
+     "acesso a grupos de criadores",
+     "atenção do criador"
+    ]
+   },
+   {
+    "n": 5,
+    "passo": "Montar e entregar os kits",
+    "recursos": [
+     "material dos kits",
+     "frete para zona rural"
+    ]
+   },
+   {
+    "n": 6,
+    "passo": "Acompanhar cada criador por WhatsApp e cobrar a mensalidade",
+    "recursos": [
+     "relação com o criador",
+     "resíduo orgânico do criador"
+    ]
+   }
+  ],
+  "recursos": [
+   {
+    "nome": "fornecedor de colônia inicial",
+    "tipo": "insumo",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Não confirmado quem vende colônia ou ovos no Brasil em pequena escala nem o prazo de entrega."
+   },
+   {
+    "nome": "conhecimento de criação de larva",
+    "tipo": "conhecimento",
+    "importancia": "essencial",
+    "estado": "falta",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Há material aberto de universidades e Embrapa a confirmar. Leva semanas para acertar umidade e temperatura."
+   },
+   {
+    "nome": "tempo do ciclo",
+    "tipo": "tempo",
+    "importancia": "essencial",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": false,
+    "nota": "Um ciclo de ovo a larva leva semanas. Um teste de 4 semanas cabe no limite de 30 dias só se a colônia chegar na primeira semana."
+   },
+   {
+    "nome": "regra do MAPA para alimentação animal",
+    "tipo": "condição",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Vender larva pronta pode exigir registro, que não sai em 30 dias. Vender o kit para uso próprio precisa de confirmação."
+   },
+   {
+    "nome": "espaço coberto e ventilado",
+    "tipo": "infraestrutura",
+    "importancia": "importante",
+    "estado": "desconhecido",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Uma área pequena basta no teste; cheiro pode incomodar vizinho na cidade."
+   },
+   {
+    "nome": "acesso a grupos de criadores",
+    "tipo": "acesso",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Grupos de WhatsApp e Facebook por região."
+   },
+   {
+    "nome": "atenção do criador",
+    "tipo": "atenção",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "O criador precisa alimentar a caixa toda semana. Sem rotina, a colônia morre."
+   },
+   {
+    "nome": "material dos kits",
+    "tipo": "utensílio",
+    "importancia": "essencial",
+    "estado": "tem",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Caixas plásticas, telas e substrato se compram em loja comum."
+   },
+   {
+    "nome": "frete para zona rural",
+    "tipo": "infraestrutura",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Correios ou retirada em loja agropecuária parceira."
+   },
+   {
+    "nome": "resíduo orgânico do criador",
+    "tipo": "insumo",
+    "importancia": "essencial",
+    "estado": "desconhecido",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Sem resíduo suficiente, a produção não substitui ração."
+   },
+   {
+    "nome": "relação com o criador",
+    "tipo": "relação",
+    "importancia": "importante",
+    "estado": "falta",
+    "troca_vale": false,
+    "chega_a_tempo": true,
+    "nota": "Nasce do vídeo e do primeiro ciclo bem-sucedido."
+   },
+   {
+    "nome": "dinheiro para começar",
+    "tipo": "dinheiro",
+    "importancia": "importante",
+    "estado": "fraco",
+    "troca_vale": true,
+    "chega_a_tempo": true,
+    "nota": "Até R$ 7 mil (estimativa)."
+   }
+  ],
+  "lacunas": [
+   {
+    "lacuna": "Quanto a ração de tilápia e de galinha vendida no Brasil depende de farinha de peixe e quanto subiu em 2026.",
+    "dado_que_fecha": "Tabela de preço de 3 lojas de ração de 2025 e 2026 e consulta a um zootecnista."
+   },
+   {
+    "lacuna": "Quanta larva uma caixa produz por semana e quanta ração isso substitui.",
+    "dado_que_fecha": "O ciclo de teste de 4 semanas pesado na balança."
+   },
+   {
+    "lacuna": "Se a venda de kit para uso próprio dispensa registro no MAPA.",
+    "dado_que_fecha": "Consulta formal à superintendência do MAPA no estado."
+   }
+  ]
+ }
+]
